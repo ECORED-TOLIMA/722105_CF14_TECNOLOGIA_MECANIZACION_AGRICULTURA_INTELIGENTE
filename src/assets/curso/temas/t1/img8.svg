@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="80" height="80" viewBox="0 0 80 80">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_467065" data-name="Rectangle 467065" width="59" height="59" transform="translate(0.267 0)" fill="#633f02"/>
+    </clipPath>
+  </defs>
+  <g id="img8" transform="translate(-0.5 0.136)">
+    <rect id="Rectangle_402006" data-name="Rectangle 402006" width="80" height="80" rx="5" transform="translate(0.5 -0.136)" fill="#feb241"/>
+    <g id="Group_1202494" data-name="Group 1202494" transform="translate(10.223 10.859)">
+      <g id="Group_1202493" data-name="Group 1202493" transform="translate(0.009 0.005)" clip-path="url(#clip-path)">
+        <path id="Path_1071039" data-name="Path 1071039" d="M0,239.022l9.9,0v-4.983a7.938,7.938,0,0,1-8.912-7.881,1.038,1.038,0,0,1,1.092-.981l2.209.036a7.779,7.779,0,0,1,6.58,4.011,8.033,8.033,0,0,1,7.056-4.04l1.778.01a1.023,1.023,0,0,1,1.058,1.116,7.942,7.942,0,0,1-8.9,7.723l0,4.991,16.793,0-.016-3.006a5.034,5.034,0,0,1-5.919-4.932c0-.311.382-.912.677-.909l3.131.032a4.88,4.88,0,0,1,2.111.869l.02-2.957a7.961,7.961,0,0,1-8.9-7.716,1.361,1.361,0,0,1,.318-.907c.644-.5,3.992-.306,5.589.294-.119-2.522,1.456-4.777,3.443-6.313a1.066,1.066,0,0,1,1.155.058c1.949,1.586,3.457,3.727,3.35,6.257a12.93,12.93,0,0,1,4.622-.557c.7,0,1.272.273,1.285,1.047a7.937,7.937,0,0,1-8.893,7.825l0,10.917H47.418l0-4.989a7.946,7.946,0,0,1-8.9-7.725,1.073,1.073,0,0,1,.919-1.13l2.207.024a7.96,7.96,0,0,1,6.765,4.016,7.928,7.928,0,0,1,6.856-4.023l1.923-.012a1.039,1.039,0,0,1,1.109,1.127,7.958,7.958,0,0,1-8.915,7.727l-.01,4.978,9.9.011-.021,1.969H.027Zm29.648-16.2a5.139,5.139,0,0,0,1.954-3.758,5.8,5.8,0,0,0-1.98-3.447,5.261,5.261,0,0,0-1.891,3.58,4.757,4.757,0,0,0,1.917,3.625m-1.1,3.317a5.95,5.95,0,0,0-6.7-4.862,5.972,5.972,0,0,0,6.7,4.862m8.854-4.864a5.942,5.942,0,0,0-6.669,4.865,5.922,5.922,0,0,0,6.669-4.865M9.8,232.061a6.034,6.034,0,0,0-6.743-4.869A6,6,0,0,0,9.8,232.061m8.863-4.865a6.016,6.016,0,0,0-6.721,4.852,5.949,5.949,0,0,0,6.721-4.852m28.676,4.829a6.027,6.027,0,0,0-6.746-4.826,5.953,5.953,0,0,0,6.746,4.826m8.856-4.832a6.023,6.023,0,0,0-6.717,4.859,5.936,5.936,0,0,0,6.717-4.859m-27.745,6.82a3.111,3.111,0,0,0-3.545-1.874,3.047,3.047,0,0,0,3.545,1.874" transform="translate(-0.008 -181.721)" fill="#633f02"/>
+        <path id="Path_1071040" data-name="Path 1071040" d="M167.183,53.6a6.916,6.916,0,1,1-6.916-6.916,6.916,6.916,0,0,1,6.916,6.916m-1.981,0a4.935,4.935,0,1,0-4.935,4.935A4.935,4.935,0,0,0,165.2,53.6" transform="translate(-130.634 -39.768)" fill="#633f02"/>
+        <rect id="Rectangle_467053" data-name="Rectangle 467053" width="1.972" height="2.012" transform="translate(28.646 22.709)" fill="#633f02"/>
+        <rect id="Rectangle_467054" data-name="Rectangle 467054" width="1.972" height="2.015" transform="translate(28.646 25.654)" fill="#633f02"/>
+        <rect id="Rectangle_467055" data-name="Rectangle 467055" width="1.972" height="1.972" transform="translate(28.646 -0.004)" fill="#633f02"/>
+        <rect id="Rectangle_467056" data-name="Rectangle 467056" width="1.974" height="1.959" transform="translate(28.646 2.956)" fill="#633f02"/>
+        <rect id="Rectangle_467057" data-name="Rectangle 467057" width="2.02" height="2.001" transform="matrix(0.705, -0.709, 0.709, 0.705, 19.152, 4.753)" fill="#633f02"/>
+        <rect id="Rectangle_467058" data-name="Rectangle 467058" width="2.026" height="2.002" transform="matrix(0.704, -0.71, 0.71, 0.704, 37.269, 4.755)" fill="#633f02"/>
+        <rect id="Rectangle_467059" data-name="Rectangle 467059" width="2.005" height="2.026" transform="matrix(0.711, -0.703, 0.703, 0.711, 21.235, 6.801)" fill="#633f02"/>
+        <rect id="Rectangle_467060" data-name="Rectangle 467060" width="2.029" height="2.013" transform="matrix(0.713, -0.701, 0.701, 0.713, 35.168, 6.819)" fill="#633f02"/>
+        <path id="Path_1071041" data-name="Path 1071041" d="M144.7,133.792l-1.377-1.431,1.386-1.39,1.408,1.4Z" transform="translate(-122.089 -111.567)" fill="#633f02"/>
+        <path id="Path_1071042" data-name="Path 1071042" d="M239.253,133.8l-1.431-1.408,1.424-1.4,1.375,1.388Z" transform="translate(-202.587 -111.585)" fill="#633f02"/>
+        <path id="Path_1071043" data-name="Path 1071043" d="M130.616,147.862l-1.378-1.433,1.386-1.391,1.406,1.4Z" transform="translate(-110.094 -123.549)" fill="#633f02"/>
+        <path id="Path_1071044" data-name="Path 1071044" d="M253.347,147.826l-1.423-1.4,1.413-1.419,1.384,1.421Z" transform="translate(-214.599 -123.525)" fill="#633f02"/>
+        <rect id="Rectangle_467061" data-name="Rectangle 467061" width="1.988" height="1.972" transform="translate(15.789 12.843)" fill="#633f02"/>
+        <rect id="Rectangle_467062" data-name="Rectangle 467062" width="1.958" height="1.972" transform="translate(18.79 12.843)" fill="#633f02"/>
+        <rect id="Rectangle_467063" data-name="Rectangle 467063" width="1.958" height="1.972" transform="translate(38.516 12.843)" fill="#633f02"/>
+        <rect id="Rectangle_467064" data-name="Rectangle 467064" width="1.988" height="1.972" transform="translate(41.487 12.843)" fill="#633f02"/>
+      </g>
+    </g>
+  </g>
+</svg>

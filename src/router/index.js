@@ -14,6 +14,10 @@ const router = createRouter({
       component: Inicio,
     },
     {
+      path: '/contenidos',
+      redirect: { name: 'inicio', hash: '#contenidos' },
+    },
+    {
       path: '/introduccion',
       name: 'introduccion',
       component: () =>
@@ -44,6 +48,24 @@ const router = createRouter({
           name: 'tema3',
           component: () =>
             import(/* webpackChunkName: "tema3" */ '../views/Tema3.vue'),
+        },
+        {
+          path: 'tema4',
+          name: 'tema4',
+          component: () =>
+            import(/* webpackChunkName: "tema4" */ '../views/Tema4.vue'),
+        },
+        {
+          path: 'tema5',
+          name: 'tema5',
+          component: () =>
+            import(/* webpackChunkName: "tema5" */ '../views/Tema5.vue'),
+        },
+        {
+          path: 'tema6',
+          name: 'tema6',
+          component: () =>
+            import(/* webpackChunkName: "tema6" */ '../views/Tema6.vue'),
         },
       ],
     },

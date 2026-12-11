@@ -1,1 +1,1 @@
-module.exports = 'Ecored Base PKG'
+module.exports = 'Siembra mecanizada y de precisión de cultivos'
