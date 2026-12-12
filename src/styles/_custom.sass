@@ -657,6 +657,218 @@ figcaption
   tbody tr:nth-child(even)
     background-color: $white
 
+.tema2-figura-semillas
+  display: block
+  width: 100%
+  max-height: 38rem
+  object-fit: contain
+
+.tema2-acordeon
+  &__tarjeta
+    background-color: #E8D6D6
+
+    &.acordion__activo
+      background-color: #F8EDD3
+
+  &__imagen
+    display: block
+    width: 100%
+    max-height: 16rem
+    object-fit: cover
+
+.tema2-pastilla
+  padding-left: 0
+
+  &__icono
+    display: flex
+    flex: 0 0 50px
+    align-items: center
+    justify-content: center
+    width: 50px
+    height: 50px
+    margin-left: -8px
+    border-radius: 50%
+    background-color: $color-adicional-2
+
+    i
+      color: $white
+      font-size: 1.5rem
+
+.tema2-semillas-tratadas-imagen
+  display: block
+  width: 100%
+  height: 100%
+  min-height: 19rem
+  object-fit: cover
+
+.tema2-semillas-tratadas-ejemplo
+  position: relative
+  background-color: #EEFFDB
+
+  &::before
+    position: absolute
+    top: 0
+    left: 0
+    width: 2rem
+    height: .5rem
+    background-color: #8DE56A
+    content: ''
+
+.tema2-germinacion
+  overflow: hidden
+
+  &__imagen
+    display: block
+    width: 100%
+    max-height: 18rem
+    object-fit: cover
+
+  &__contenido
+    background-color: #B9F48E
+
+.tema2-prueba-germinacion-imagen
+  display: block
+  width: 100%
+  height: 100%
+  min-height: 30rem
+  object-fit: cover
+
+.tema2-linea-tiempo
+  .linea-tiempo-d__item__content__title
+    font-weight: 700
+
+  &.color-primario .linea-tiempo-d__item--selected .linea-tiempo-d__item__number
+    background-color: #982C03
+    color: $white !important
+
+@media (max-width: $bp-max-md)
+  .tema2-prueba-germinacion-imagen
+    height: auto
+    min-height: 0
+
+.tema2-resultados-repeticiones
+  position: relative
+  background-color: #F8EDD3
+
+  &::before
+    position: absolute
+    top: 0
+    left: 0
+    width: 2rem
+    height: .5rem
+    background-color: #E8CB91
+    content: ''
+
+.tema2-resultados-imagen
+  display: block
+  width: 100%
+  height: 100%
+  min-height: 20rem
+  object-fit: cover
+
+.tema2-figura-emergencia
+  display: block
+  width: 100%
+  max-height: 35rem
+  object-fit: cover
+
+@media (max-width: $bp-max-md)
+  .tema2-resultados-imagen
+    height: auto
+    min-height: 0
+
+.tema2-tabs
+  .tabs-c__tab--active
+    border-bottom-color: #982C03 !important
+
+    &::before
+      border-top-color: #982C03
+
+  &__imagen
+    display: block
+    width: 100%
+    max-height: 18rem
+    object-fit: cover
+
+.tema2-ejemplo-parametros
+  position: relative
+  background-color: #EEFFDB
+
+  &::before
+    position: absolute
+    top: 0
+    left: 0
+    width: 2rem
+    height: .5rem
+    background-color: #8DE56A
+    content: ''
+
+.tema2-perdidas
+  overflow: hidden
+  background-color: #B9F48E
+
+  &__contenido
+    background-color: #B9F48E
+
+  &__icono
+    display: block
+    width: 80px
+    max-width: 100%
+
+  &__imagen
+    display: block
+    width: 100%
+    height: 100%
+    min-height: 20rem
+    object-fit: cover
+
+.tema2-ejemplo-semillas
+  background-color: #EEFFDB
+
+  &__imagen
+    display: block
+    width: 100%
+    height: 100%
+    min-height: 36rem
+    object-fit: cover
+
+.tema2-resultados-titulo
+  background-color: #FFC96D
+  text-align: center
+
+.tema2-resultado
+  &__tarjeta
+    border-radius: 1.25rem
+    background-color: #A0E57E
+
+  .tarjeta-avatar-b__img
+    z-index: 1
+
+.tema2-reflexion
+  &__icono
+    display: flex
+    align-items: center
+    justify-content: center
+    background-color: #A0E57E
+
+    img
+      display: block
+      width: 60px
+      max-width: none
+
+  &__contenido
+    background-color: #185A07
+
+    h5,
+    p
+      color: $white
+
+@media (max-width: $bp-max-md)
+  .tema2-perdidas__imagen,
+  .tema2-ejemplo-semillas__imagen
+    height: auto
+    min-height: 0
+
 
 // Tema 3
 .tema3-bloque-apertura
