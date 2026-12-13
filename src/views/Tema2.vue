@@ -20,7 +20,7 @@
 
     .row.align-items-center.justify-content-center.mb-4
       .col-lg-1.mb-3.mb-md-0.d-none.d-lg-block
-        img.tema2-icono(src='@/assets/curso/temas/t2/img2.svg', alt='Semilla y estructuras relacionadas con su desarrollo')
+        img.tema2-icono(src='@/assets/curso/temas/t2/img2.svg', alt='')
       .col-lg-11
         .tema2-nota.p-2.px-4
           p.mb-0 La semilla es la estructura que contiene el embrión de una planta. En condiciones favorables, ese embrión puede desarrollarse y dar origen a una nueva planta. En la producción agrícola, el material elegido para sembrar debe responder a las condiciones del terreno, al propósito del cultivo y al sistema de siembra disponible.
@@ -81,19 +81,19 @@
           p Al recibir la semilla, se compara la información del rótulo con lo solicitado. Se revisan la especie, la variedad o el híbrido, el número de lote y, cuando estén disponibles, los datos de germinación, pureza y tratamiento. También se comprueba que el empaque esté íntegro y que el rótulo sea legible. Si se encuentra una diferencia entre el material recibido y el solicitado, se registra la novedad antes de distribuir la semilla.
           p.mb-0 El número de lote permite vincular el material recibido con las pruebas y los registros de campo. Por ejemplo, si llegan dos lotes de semillas del mismo híbrido, cada prueba de germinación debe quedar asociada al lote del que se tomó la muestra. Así, el resultado puede utilizarse para calcular la densidad de siembra del material que efectivamente se llevará al campo.
         .col-lg-4
-          img.tema2-acordeon__imagen(src='@/assets/curso/temas/t2/img4.png', alt='Persona revisando el rótulo de un empaque de semillas')
+          img.tema2-acordeon__imagen(src='@/assets/curso/temas/t2/img4.png', alt='')
       .row.align-items-center(titulo='Almacenamiento y traslado')
         .col-lg-8.mb-4.mb-lg-0
           p La semilla se conserva en empaques identificados y bajo las condiciones de almacenamiento indicadas para el material. Al organizar el espacio, se protege de la humedad, el calor excesivo y los daños durante la manipulación. Si hay varios lotes de semillas, se mantienen separados para evitar mezclas y facilitar su identificación al momento de preparar los insumos.
           p.mb-0 Antes del traslado al campo, se verifica cuánta semilla se necesita y se registra qué lote de semillas se destina a cada lote de terreno. Durante el cargue y el transporte, se procura conservar la integridad de los empaques y la legibilidad de los rótulos. Si queda semilla después de la jornada, se registra el saldo y se devuelve al lugar de almacenamiento con su identificación.
         .col-lg-4
-          img.tema2-acordeon__imagen(src='@/assets/curso/temas/t2/img5.png', alt='Sacos de semillas identificados y organizados en un almacén')
+          img.tema2-acordeon__imagen(src='@/assets/curso/temas/t2/img5.png', alt='')
       .row.align-items-center(titulo='Revisión sanitaria antes de sembrar')
         .col-lg-8.mb-4.mb-lg-0
           p Antes de cargar la sembradora, se inspeccionan los empaques y una muestra de semillas para observar señales como presencia de insectos, moho, humedad o daños visibles. Conviene revisar más de un empaque cuando el lote se distribuye en varios sacos, ya que un problema puede concentrarse en una parte del material.
           p.mb-0 Si se detectan indicios de deterioro, se separa e identifica el material afectado y se registra lo observado para su evaluación. Por ejemplo, si uno de los sacos presenta humedad y semillas aglomeradas, se revisa su condición antes de incorporarlo a la siembra. Si se decide usar otro lote de semillas, se comprueba su porcentaje de germinación y se revisa si es necesario ajustar la densidad programada.
         .col-lg-4
-          img.tema2-acordeon__imagen(src='@/assets/curso/temas/t2/img6.png', alt='Operario cargando un saco de semillas en la sembradora')
+          img.tema2-acordeon__imagen(src='@/assets/curso/temas/t2/img6.png', alt='')
 
     p.mb-4 Los tratamientos de semilla responden a distintas finalidades. Algunos ayudan a proteger la semilla frente a organismos que pueden afectarla durante el establecimiento. Otros, como ciertos recubrimientos, modifican su superficie o su forma para facilitar la dosificación. Antes de manipular una semilla tratada, se revisan las indicaciones del rótulo y las medidas de protección que correspondan. La identificación del tratamiento se conserva en el registro de siembra.
 
@@ -104,7 +104,7 @@
 
     .row.align-items-stretch.mb-5
       .col-lg-5.mb-4.mb-lg-0
-        img.tema2-semillas-tratadas-imagen(src='@/assets/curso/temas/t2/img7.png', alt='Semillas de maíz identificadas para su manejo antes de la siembra')
+        img.tema2-semillas-tratadas-imagen(src='@/assets/curso/temas/t2/img7.png', alt='')
       .col-lg-7
         p Cuando un lote de semillas ha recibido un tratamiento, se verifica que el rótulo permita identificarlo y que las indicaciones de manejo estén disponibles para el personal. En la recepción se registran el número de lote, la identificación del tratamiento cuando corresponda, la cantidad recibida y las observaciones sobre el estado del empaque. Estos datos se conservan al distribuir las bolsas entre jornadas o sectores.
         .tema2-semillas-tratadas-ejemplo.p-4
@@ -115,7 +115,7 @@
       h2 2.3 Pruebas de germinación: finalidad, materiales, métodos y procedimiento
 
     .tema2-germinacion.mb-4
-      img.tema2-germinacion__imagen(src='@/assets/curso/temas/t2/img8.png', alt='Plántula en crecimiento observada durante una prueba de germinación')
+      img.tema2-germinacion__imagen(src='@/assets/curso/temas/t2/img8.png', alt='')
       .tema2-germinacion__contenido.p-4
         p.mb-0 Una prueba de germinación determina qué proporción de una muestra produce plántulas normales bajo las condiciones del ensayo. Su finalidad es apoyar decisiones como comparar lotes de semillas, revisar el dato declarado en el rótulo y estimar la densidad de siembra necesaria para alcanzar una población objetivo.
 
@@ -132,7 +132,7 @@
 
     .row.align-items-start
       .col-lg-5.mb-4.mb-lg-0
-        img.tema2-prueba-germinacion-imagen(src='@/assets/curso/temas/t2/img9.png', alt='Semilla de maíz germinada utilizada para ilustrar el procedimiento')
+        img.tema2-prueba-germinacion-imagen(src='@/assets/curso/temas/t2/img9.png', alt='')
       .col-lg-7
         LineaTiempoD.color-acento-botones.tema2-linea-tiempo
           .row(numero='1', titulo='Identificar y tomar la muestra')
@@ -163,7 +163,7 @@
 
     .row.align-items-center.justify-content-center.mb-4
       .col-lg-1.mb-3.mb-md-0.d-none.d-lg-block
-        img.tema2-icono(src='@/assets/curso/temas/t2/img10.svg', alt='Cálculo del porcentaje de germinación de las semillas')
+        img.tema2-icono(src='@/assets/curso/temas/t2/img10.svg', alt='')
       .col-lg-11
         .tema2-nota.p-3
           p.mb-0 Para calcular el porcentaje de germinación, se divide el número de plántulas normales entre el total de semillas evaluadas y se multiplica por 100. Cuando las repeticiones tienen el mismo número de semillas, también se puede obtener el resultado promediando sus porcentajes.
@@ -234,7 +234,7 @@
           p.mb-0 Los resultados de las repeticiones se ubican entre el 88 % y el 92 %. Si una repetición arroja un valor muy diferente de las demás, se revisan el muestreo, las condiciones del ensayo y el conteo antes de usar el promedio para tomar decisiones. También se contrasta el resultado con el dato del rótulo y con los criterios técnicos aplicables al cultivo.
         p.mb-0 En campo, la humedad, la profundidad de siembra y el estado de la superficie pueden afectar la emergencia. Por eso, la población que se establece puede diferir de la estimada a partir de la prueba. Una visita al lote permite observar dónde aparecen los espacios vacíos y orientar la revisión de sus posibles causas, como se muestra en la siguiente figura:
       .col-lg-5
-        img(src='@/assets/curso/temas/t2/img11.png', alt='Semillas de maíz en diferentes etapas de germinación sobre papel húmedo')
+        img(src='@/assets/curso/temas/t2/img11.png', alt='')
 
     .row.justify-content-center.align-items-center
       .col-lg-10
@@ -254,25 +254,25 @@
       .py-3.py-md-4(titulo='Profundidad')
         .row.align-items-center
           .col-lg-5.mb-4.mb-lg-0
-            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img13.png', alt='Mano depositando una semilla en el suelo a la profundidad prevista')
+            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img13.png', alt='')
           .col-lg-7
             p.mb-0 Es la distancia entre la superficie del suelo y la semilla depositada. Se define según los requerimientos del cultivo, el tamaño de la semilla y las condiciones de humedad y textura del suelo. Una semilla demasiado superficial puede quedar en una capa que se seca con rapidez, mientras que una profundidad excesiva puede dificultar la emergencia de la plántula.
       .py-3.py-md-4(titulo='Distancias de siembra')
         .row.align-items-center
           .col-lg-5.mb-4.mb-lg-0
-            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img14.png', alt='Surcos preparados con una separación uniforme para la siembra')
+            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img14.png', alt='')
           .col-lg-7
             p.mb-0 La distancia entre surcos es el espacio que separa una hilera de otra y se establece mediante la ubicación de los cuerpos de siembra. La distancia entre semillas es el espacio entre dos semillas consecutivas dentro de una misma hilera y se regula mediante la dosificación. Ambas medidas determinan cómo se distribuye la semilla sobre el terreno.
       .py-3.py-md-4(titulo='Densidad de siembra')
         .row.align-items-center
           .col-lg-5.mb-4.mb-lg-0
-            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img15.png', alt='Semillas distribuidas en un surco para definir la densidad de siembra')
+            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img15.png', alt='')
           .col-lg-7
             p.mb-0 Es la cantidad de semillas que se deposita por unidad de superficie. Suele expresarse en semillas por hectárea para planear el abastecimiento y en semillas por metro de surco para configurar y comprobar la sembradora. La conversión entre ambas unidades depende de la distancia entre surcos, porque esta determina cuántos metros de hilera caben en una hectárea.
       .py-3.py-md-4(titulo='Población objetivo')
         .row.align-items-center
           .col-lg-5.mb-4.mb-lg-0
-            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img16.png', alt='Cultivo establecido en hileras uniformes de acuerdo con la población objetivo')
+            img.tema2-tabs__imagen(src='@/assets/curso/temas/t2/img16.png', alt='')
           .col-lg-7
             p.mb-0 Es la cantidad de plantas que se espera establecer por unidad de superficie, generalmente expresada en plantas por hectárea. Se define según el cultivo, la variedad o el híbrido y las condiciones del lote, como la disponibilidad de agua y la fertilidad del suelo. La población objetivo sirve de punto de partida para calcular cuántas semillas se deben depositar, considerando su germinación y las pérdidas previstas en campo.
 
@@ -289,11 +289,11 @@
           p Las pérdidas por germinación corresponden, para efectos del cálculo, a la proporción de semillas que no produjo plántulas normales en la prueba. Las pérdidas en campo corresponden a la proporción adicional que se estima que no llegará a establecerse debido a las condiciones del terreno o de la operación. En este ejercicio, la pérdida en campo se aplica a la proporción de semillas que, según la prueba, produciría plántulas normales.
           .row.align-items-center
             .col-auto.mb-3.mb-sm-0.d-none.d-lg-block
-              img.tema2-perdidas__icono(src='@/assets/curso/temas/t2/img17.svg', alt='Representación de un conjunto de semillas')
+              img.tema2-perdidas__icono(src='@/assets/curso/temas/t2/img17.svg', alt='')
             .col-sm
               p.mb-0 El peso de mil semillas expresa en gramos cuánto pesan mil semillas del lote. Permite convertir una densidad expresada en semillas por hectárea a una cantidad en kilogramos. Esta conversión resulta útil para calcular la compra, distribuir las bolsas entre lotes y planear el abastecimiento de la sembradora.
       .col-lg-5
-        img.tema2-perdidas__imagen(src='@/assets/curso/temas/t2/img18.png', alt='Semillas junto a una balanza para determinar el peso de mil semillas')
+        img.tema2-perdidas__imagen(src='@/assets/curso/temas/t2/img18.png', alt='')
 
     .titulo-pastilla.tema2-pastilla.mb-4
       .tema2-pastilla__icono
@@ -305,14 +305,14 @@
 
       .row.align-items-stretch.mb-4
         .col-lg-5.mb-4.mb-lg-0
-          img.tema2-ejemplo-semillas__imagen(src='@/assets/curso/temas/t2/img19.png', alt='Cultivo joven de maíz establecido en hileras')
+          img.tema2-ejemplo-semillas__imagen(src='@/assets/curso/temas/t2/img19.png', alt='')
         .col-lg-7
           .tema2-resultados-titulo.p-3.mb-3
             p.mb-0 Con los datos del ejemplo anterior, se obtienen tres resultados:
 
           .tarjeta-avatar-b.tema2-resultado.mb-3
             .tarjeta-avatar-b__img
-              img(src='@/assets/curso/temas/t2/img20.svg', alt='Densidad de semillas por hectárea')
+              img(src='@/assets/curso/temas/t2/img20.svg', alt='')
             .tarjeta.tema2-resultado__tarjeta
               .p-4
                 h5 Densidad por hectárea
@@ -320,7 +320,7 @@
 
           .tarjeta-avatar-b.tema2-resultado.mb-3
             .tarjeta-avatar-b__img
-              img(src='@/assets/curso/temas/t2/img21.svg', alt='Peso de la semilla expresado en kilogramos por hectárea')
+              img(src='@/assets/curso/temas/t2/img21.svg', alt='')
             .tarjeta.tema2-resultado__tarjeta
               .p-4
                 h5 Kilogramos por hectárea
@@ -328,7 +328,7 @@
 
           .tarjeta-avatar-b.tema2-resultado
             .tarjeta-avatar-b__img
-              img(src='@/assets/curso/temas/t2/img22.svg', alt='Cálculo de la cantidad de semilla para toda el área')
+              img(src='@/assets/curso/temas/t2/img22.svg', alt='')
             .tarjeta.tema2-resultado__tarjeta
               .p-4
                 h5 Cantidad para toda el área

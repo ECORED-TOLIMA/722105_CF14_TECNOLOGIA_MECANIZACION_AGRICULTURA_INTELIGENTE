@@ -9,7 +9,7 @@
       h1 Introducción
 
     .row.align-items-stretch.mb-4
-      .col-lg-8.mb-4.mb-lg-0
+      .col-lg-8.mb-4.mb-lg-0.order-2.order-lg-1
         p Antes de sembrar un lote de maíz, es necesario determinar cuánta semilla se requiere, qué equipo puede depositarla a la profundidad y distancia previstas y cómo se comprobará la calidad de la labor. Una estimación incorrecta de la germinación o un ajuste inadecuado de la sembradora pueden dejar espacios vacíos en los surcos y reducir la población de plantas.
 
         .cajon.color-secundario.p-4.mb-4
@@ -17,15 +17,15 @@
 
         p.mb-0 Para ejecutar la labor, se revisarán los criterios de selección y mantenimiento de los equipos, así como la calibración, los ajustes y la operación de la sembradora abonadora. Se estudiarán los métodos de siembra en media montaña y la configuración de los sistemas de dosificación a tasa variable, que permiten ajustar la cantidad de semilla según las condiciones de cada zona del lote.
 
-      .col-lg-4
-        figure.h-100.mb-0
-          img.w-100.h-100.object-fit-cover(
+      .col-lg-4.col-8.mb-4.mb-lg-0.order-1.order-lg-2
+        figure
+          img(
             src="@/assets/curso/temas/intro/img1.png"
             alt=""
           )
 
     .row.align-items-center.mb-4
-      .col-md-2.col-lg-1.mb-4.mb-md-0
+      .col-md-2.col-lg-1.mb-4.mb-md-0.d-none.d-lg-block
         figure.mb-0
           img(src="@/assets/curso/temas/intro/img2.svg" alt="")
       .col-md-10.col-lg-11

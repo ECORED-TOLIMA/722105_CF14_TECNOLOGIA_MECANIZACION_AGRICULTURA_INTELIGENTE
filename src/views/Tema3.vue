@@ -20,7 +20,7 @@
 
     .row.align-items-stretch.justify-content-center.mb-4
       .col-lg-6.col-8.mb-4.mb-lg-0
-        img(src='@/assets/curso/temas/t3/img2.png', alt='Sembradora distribuyendo semillas en el terreno')
+        img(src='@/assets/curso/temas/t3/img2.png', alt='')
       .col-lg-6
         .cajon.color-secundario.p-4.mb-3
           p.mb-0 Los equipos de siembra son herramientas o máquinas que distribuyen semillas en el terreno según el método de establecimiento del cultivo. En la siembra en surcos, la máquina abre una ranura, dosifica la semilla, la conduce al suelo y cierra el surco para favorecer el contacto entre ambos. La sembradora abonadora incorpora un sistema adicional para dosificar y colocar el fertilizante durante la misma pasada. Su ubicación respecto de la semilla se regula de acuerdo con la recomendación agronómica y las posibilidades del equipo.
@@ -59,7 +59,7 @@
 
     .row.align-items-center.justify-content-center
       .col-auto.mb-3.mb-md-0.d-none.d-block
-        img.tema3-icono(src='@/assets/curso/temas/t3/img3.svg', alt='Condiciones del suelo para la siembra directa')
+        img.tema3-icono(src='@/assets/curso/temas/t3/img3.svg', alt='')
       .col-md-10
         .tema3-nota.p-2.px-4
           p.mb-0 La siembra directa describe una condición de trabajo en la que la semilla se deposita en suelo sin labranza previa. Cuando hay residuos superficiales, la máquina debe manejar el rastrojo para abrir y cerrar el surco. Tanto una sembradora de precisión como una a chorrillo pueden estar diseñadas para trabajar en estas condiciones.
@@ -74,7 +74,7 @@
           p.mb-0 La selección de la sembradora parte del cultivo, las características del lote de semillas y los parámetros definidos para la siembra. En el caso de la finca de maíz, el equipo debe trabajar con surcos separados 0,80 m y permitir una entrega cercana a 75.000 semillas por hectárea. También se comprueba su compatibilidad con el tractor, su capacidad para trabajar en el terreno disponible y el estado de los componentes.
         p.mb-0 Antes de seleccionar la sembradora, conviene revisar cómo se acopla al tractor, cómo dosifica los insumos y cómo deposita la semilla en el surco. En los siguientes ítems se explica qué función cumple cada sistema y qué se debe comprobar para determinar si el equipo es adecuado para la labor:
       .col-lg-6.col-8.mb-4.mb-lg-0.order-1.order-lg-2
-        img(src='@/assets/curso/temas/t3/img4.png', alt='Tractor con sembradora trabajando en un lote preparado')
+        img(src='@/assets/curso/temas/t3/img4.png', alt='')
 
     SlyderB.tema3-slyder.mb-4(:datos='datosSlyder')
 
@@ -92,7 +92,7 @@
 
     .row.align-items-stretch.justify-content-center
       .col-lg-5.col-8.mb-4.mb-lg-0.order-2.order-lg-1
-        img(src='@/assets/curso/temas/t3/img10.png', alt='Técnico consultando información y revisando una sembradora')
+        img(src='@/assets/curso/temas/t3/img10.png', alt='')
       .col-lg-7.mb-4.mb-lg-0.order-1.order-lg-2
         p.mb-4 El manual del operador se consulta con el modelo y, cuando corresponda, con el número de serie de la sembradora. Allí se revisan las condiciones de acople y nivelación, la selección del dosificador, las tablas de dosis y los intervalos de mantenimiento. La configuración recomendada sirve como punto de partida y se comprueba con los insumos que se utilizarán en el lote.
         p.mb-0 El mantenimiento preventivo incluye limpiar las tolvas y los conductos, lubricar los puntos indicados e inspeccionar el desgaste de discos, ruedas, cadenas y dosificadores. Después de trabajar con fertilizante, se retiran los residuos según las instrucciones del fabricante. Antes de intervenir la máquina, se inmoviliza el conjunto, se apaga el tractor, se retira la llave y se aíslan las fuentes de energía. Si la tarea exige mantener elevado el implemento, se emplean los soportes o bloqueos especificados por el fabricante.
@@ -113,13 +113,13 @@
               h5 Prueba estática
               p.mb-0 Se realiza con la sembradora detenida y permite comprobar la dosis inicial antes de llevar el equipo al lote. Se acciona el dosificador con la función de prueba o, en los modelos con rueda motriz que lo permiten, se simula una distancia mediante un número determinado de vueltas de la rueda. El material se recoge por separado en cada salida. Luego se cuenta o pesa la semilla, según el sistema de dosificación, y se pesa el fertilizante. Los resultados se comparan con la cantidad prevista y entre salidas para detectar diferencias. Si se realiza un ajuste, se repite la prueba con la misma distancia simulada.
             .col-lg-6.mb-4.mb-lg-0.order-1.order-lg-2
-              img.tema3-metodo-imagen(src='@/assets/curso/temas/t3/img11.png', alt='Operario realizando una prueba estática en una sembradora')
+              img.tema3-metodo-imagen(src='@/assets/curso/temas/t3/img11.png', alt='')
           .row.align-items-center.p-4
             .col-lg-6.mb-4.mb-lg-0.order-2.order-lg-1
               h5 Prueba de campo
               p.mb-0 Se recorre una distancia conocida en un tramo representativo del lote y a la velocidad de trabajo prevista. Según lo que se quiera comprobar, se recoge el material dosificado por cada salida o se descubren las semillas depositadas en un tramo medido de surco. Esto permite verificar la cantidad aplicada e identificar diferencias entre los cuerpos de siembra. En la siembra de precisión, además del conteo, se miden las distancias entre semillas consecutivas para detectar sitios con dos semillas y espacios vacíos, incluso cuando la cantidad total coincide con la meta.
             .col-lg-6.mb-4.mb-lg-0.order-1.order-lg-2
-              img.tema3-metodo-imagen(src='@/assets/curso/temas/t3/img12.png', alt='Técnico verificando una prueba de la sembradora en campo')
+              img.tema3-metodo-imagen(src='@/assets/curso/temas/t3/img12.png', alt='')
 
     p.mb-4 El promedio general sirve para estimar la dosis de la máquina. La medición por salida permite detectar diferencias que ese promedio puede ocultar. Si una línea entrega menos material que las demás, primero se revisan su dosificador y su conducto antes de modificar el ajuste general.
 
@@ -135,7 +135,7 @@
         .crd_hover_txt(tabindex='0', role='group', aria-label='Dosis fuera de la meta')
           .crd_hover_txt--img
             figure
-              img(src='@/assets/curso/temas/t3/img13.png', alt='Sembradora trabajando con una dosificación que debe comprobarse')
+              img(src='@/assets/curso/temas/t3/img13.png', alt='')
           .crd_hover_txt--body
             h5.t1.mb-3 Dosis fuera de la meta
             h5.t2.mb-3 Dosis fuera de la meta
@@ -145,7 +145,7 @@
         .crd_hover_txt(tabindex='0', role='group', aria-label='Diferencias entre salidas')
           .crd_hover_txt--img
             figure
-              img(src='@/assets/curso/temas/t3/img14.png', alt='Sembradora de varias líneas utilizada para comparar la entrega entre salidas')
+              img(src='@/assets/curso/temas/t3/img14.png', alt='')
           .crd_hover_txt--body
             h5.t1.mb-3 Diferencias entre salidas
             h5.t2.mb-3 Diferencias entre salidas
@@ -155,7 +155,7 @@
         .crd_hover_txt(tabindex='0', role='group', aria-label='Distribución irregular')
           .crd_hover_txt--img
             figure
-              img(src='@/assets/curso/temas/t3/img15.png', alt='Sembradora de precisión en la que se verifica la distribución de las semillas')
+              img(src='@/assets/curso/temas/t3/img15.png', alt='')
           .crd_hover_txt--body
             h5.t1.mb-3 Distribución irregular
             h5.t2.mb-3 Distribución irregular
@@ -204,7 +204,7 @@
     .tema3-ejemplo-dosificacion.p-4
       .row.align-items-stretch
         .col-lg-5.mb-4.mb-lg-0
-          img(src='@/assets/curso/temas/t3/img16.png', alt='Envase de producto junto a un cultivo joven de maíz')
+          img(src='@/assets/curso/temas/t3/img16.png', alt='')
         .col-lg-7
           p.mb-4 Con una meta de 75.000 semillas por hectárea y surcos a 0,80 m, se esperan 6 semillas por metro de surco. En una prueba de 10 m se deben encontrar aproximadamente 60 semillas por línea. Si el conteo coincide con la meta, se miden las separaciones consecutivas para determinar si la entrega es uniforme. Una línea puede sumar 60 semillas y presentar dobles que compensan los espacios vacíos en el conteo total.
           .tema3-ejemplo-dosificacion__destacado.p-3.px-4
@@ -243,11 +243,11 @@
             h4 Relación total
             p.mb-0 La primera etapa tiene un conductor de 18 dientes y un conducido de 24. La segunda tiene un conductor de 20 dientes y un conducido de 30. La relación total es (18 ÷ 24) × (20 ÷ 30) = 0,50. El plato da media vuelta por cada vuelta de la rueda motriz.
           .col-lg-3.d-none.d-lg-block
-            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img18.svg', alt='Engranaje que representa la relación total de transmisión')
+            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img18.svg', alt='')
 
         .row.align-items-center
           .col-lg-3.mb-4.mb-md-0.d-none.d-lg-block
-            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img19.svg', alt='Sembradora que representa los sitios de siembra por metro de surco')
+            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img19.svg', alt='')
           .col-lg-9
             h4 Sitios por metro de surco
             p.text-left.mb-0 Las 24 celdas del plato multiplicadas por 0,50 dan 12 sitios por vuelta de la rueda. Como en esa vuelta se recorren 2 m, se obtienen 6 sitios por metro.
@@ -257,11 +257,11 @@
             h4 Distancia entre sitios
             p.mb-0 Al dividir 1 m entre 6 sitios se obtiene una separación teórica de 0,167 m, aproximadamente 16,7 cm.
           .col-lg-3.d-none.d-lg-block
-            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img20.svg', alt='Surco de cultivo que representa la distancia entre sitios de siembra')
+            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img20.svg', alt='')
 
         .row.align-items-center
           .col-lg-3.mb-4.mb-md-0.d-none.d-lg-block
-            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img21.svg', alt='Cultivo que representa la densidad teórica de siembra')
+            img.tema3-paso-icono(src='@/assets/curso/temas/t3/img21.svg', alt='')
           .col-lg-9
             h4 Densidad teórica de siembra
             p.text-left.mb-0 Con surcos a 0,80 m, una hectárea contiene 12.500 m de surco. Al multiplicar esa longitud por 6 sitios por metro se obtienen 75.000 sitios por hectárea, equivalentes a 75.000 semillas por hectárea si se deposita una semilla en cada sitio.
@@ -279,28 +279,28 @@
       LineaTiempoC.color-acento-botones.p-4(text-small)
         .row(titulo="a.")
           .col-lg-6.mb-4.mb-md-0
-            img.w-100(src='@/assets/curso/temas/t3/img22.png', alt='Componentes del tren de siembra preparados para nivelar el bastidor y fijar la profundidad')
+            img.w-100(src='@/assets/curso/temas/t3/img22.png', alt='')
           .col-lg-6
             h4 Nivelar el bastidor y fijar la profundidad inicial
             p.mb-0 Con el equipo en la posición indicada por el fabricante, se nivela el bastidor y se configura el control de profundidad según el cultivo y las condiciones del suelo. Se comprueba el ajuste inicial en todos los cuerpos de siembra.
 
         .row(titulo="b.")
           .col-lg-6.mb-4.mb-md-0
-            img.w-100(src='@/assets/curso/temas/t3/img23.png', alt='Discos del equipo trabajando el suelo para abrir y cerrar el surco')
+            img.w-100(src='@/assets/curso/temas/t3/img23.png', alt='')
           .col-lg-6
             h4 Revisar la apertura y el cierre del surco
             p.mb-0 Se comprueba el estado de los discos y el apoyo de las ruedas limitadoras. En los equipos que lo permiten, se regula la fuerza descendente para mantener la profundidad sin compactar en exceso el suelo. Las ruedas de cierre se ajustan para cubrir la semilla y evitar que la ranura quede abierta.
 
         .row(titulo="c.")
           .col-lg-6.mb-4.mb-md-0
-            img.w-100(src='@/assets/curso/temas/t3/img24.png', alt='Sembradora trabajando un tramo del lote para comprobar el resultado')
+            img.w-100(src='@/assets/curso/temas/t3/img24.png', alt='')
           .col-lg-6
             h4 Sembrar un tramo y comprobar el resultado
             p.mb-0 Después de detener e inmovilizar el equipo, se descubren semillas en varios puntos de cada línea. Se mide la profundidad y se observa si el surco quedó cerrado, si hay dobles o espacios vacíos y si quedaron residuos dentro de la ranura. Cuando se aplica fertilizante en banda, se comprueba su ubicación respecto de la semilla según la recomendación agronómica.
 
         .row(titulo="d.")
           .col-lg-6.mb-4.mb-md-0
-            img.w-100(src='@/assets/curso/temas/t3/img25.png', alt='Sembradora en campo después de corregir la configuración y repetir la prueba')
+            img.w-100(src='@/assets/curso/temas/t3/img25.png', alt='')
           .col-lg-6
             h4 Corregir y repetir la prueba
             p.mb-0 Si un solo cuerpo deja semillas superficiales, se revisan su regulador de profundidad, su rueda limitadora y el desgaste del disco. Después del ajuste se repite la medición. Si cambia de forma marcada la humedad, la firmeza o la cobertura del suelo, se vuelve a comprobar el resultado.
@@ -333,7 +333,7 @@
         .crd.crd--grayGrad
           .bottomCircle.mb-5
             figure
-              img.img80.m-auto(src="@/assets/curso/temas/t3/img27.svg", alt="Boquilla de abanico plano")
+              img.img80.m-auto(src="@/assets/curso/temas/t3/img27.svg", alt="")
           h4.text-center Abanico plano
           p.text-center.mb-0 Se utiliza con frecuencia en barras de pulverización. El patrón de cada boquilla se combina con el de las vecinas para cubrir el ancho de trabajo. La separación y la altura se ajustan según las indicaciones del fabricante.
 
@@ -341,7 +341,7 @@
         .crd.crd--grayGrad
           .bottomCircle.mb-5
             figure
-              img.img80.m-auto(src="@/assets/curso/temas/t3/img28.svg", alt="Boquilla de abanico con inducción de aire")
+              img.img80.m-auto(src="@/assets/curso/temas/t3/img28.svg", alt="")
           h4.text-center Abanico con inducción de aire
           p.text-center.mb-0 Puede producir gotas más gruesas dentro de su rango de operación. Se considera cuando ese tamaño de gota es compatible con el objetivo de cobertura y con las instrucciones del producto.
 
@@ -349,7 +349,7 @@
         .crd.crd--grayGrad
           .bottomCircle.mb-5
             figure
-              img.img80.m-auto(src="@/assets/curso/temas/t3/img29.svg", alt="Boquilla de cono hueco")
+              img.img80.m-auto(src="@/assets/curso/temas/t3/img29.svg", alt="")
           h4.text-center Cono hueco
           p.text-center.mb-0 Puede utilizarse en aplicaciones dirigidas al follaje, según el cultivo, el equipo y el patrón requerido. Su selección exige revisar la cobertura esperada y el potencial de deriva en las condiciones de trabajo.
 
@@ -371,35 +371,35 @@
     LineaTiempoE.tema3-linea-calibracion.mb-5
       .row.align-items-center(titulo="1")
         .col-lg-2.mb-3.mb-lg-0.d-none.d-lg-block
-          img(src='@/assets/curso/temas/t3/img30.svg', alt='Indicador de velocidad para medir el avance del equipo')
+          img(src='@/assets/curso/temas/t3/img30.svg', alt='')
         .col-lg-10
           h4 Medir la velocidad de avance
           p.mb-0 Se recorre una distancia conocida en condiciones representativas del terreno y se determina la velocidad real. Para el ejercicio se utiliza 6 km/h.
 
       .row.align-items-center(titulo="2")
         .col-lg-2.mb-3.mb-lg-0.d-none.d-lg-block
-          img(src='@/assets/curso/temas/t3/img31.svg', alt='Boquilla descargando líquido para medir el caudal individual')
+          img(src='@/assets/curso/temas/t3/img31.svg', alt='')
         .col-lg-10
           h4 Medir el caudal individual
           p.mb-0 Con agua limpia y a la presión de trabajo, se recoge por separado el volumen descargado por cada boquilla durante un tiempo conocido. El caudal promedio del ejercicio es de 1,20 L/min por boquilla.
 
       .row.align-items-center(titulo="3")
         .col-lg-2.mb-3.mb-lg-0.d-none.d-lg-block
-          img(src='@/assets/curso/temas/t3/img32.svg', alt='Superficie de cultivo utilizada para calcular el volumen aplicado por hectárea')
+          img(src='@/assets/curso/temas/t3/img32.svg', alt='')
         .col-lg-10
           h4 Calcular el volumen por hectárea
           p.mb-0 Con boquillas separadas 0,50 m, se multiplica el caudal por 600 y se divide entre el producto de la velocidad y la separación. El resultado es 600 × 1,20 ÷ (6 × 0,50) = 240 L/ha.
 
       .row.align-items-center(titulo="4")
         .col-lg-2.mb-3.mb-lg-0.d-none.d-lg-block
-          img(src='@/assets/curso/temas/t3/img33.svg', alt='Boquilla utilizada para comprobar la entrega entre las salidas')
+          img(src='@/assets/curso/temas/t3/img33.svg', alt='')
         .col-lg-10
           h4 Comprobar la entrega entre salidas
           p.mb-0 Se comparan los caudales individuales con el valor esperado y con el criterio del fabricante. Si una boquilla entrega 1,00 L/min mientras las demás se aproximan al valor previsto, se revisan esa boquilla y su filtro antes de cambiar la presión general.
 
       .row.align-items-center(titulo="5")
         .col-lg-2.mb-3.mb-lg-0.d-none.d-lg-block
-          img(src='@/assets/curso/temas/t3/img34.svg', alt='Medidor de volumen utilizado para confirmar el ajuste de la pulverizadora')
+          img(src='@/assets/curso/temas/t3/img34.svg', alt='')
         .col-lg-10
           h4 Confirmar el ajuste
           p.mb-0 Se repite la medición después de la intervención. Para verificar el equipo en conjunto, también se puede medir cuánta agua se consume al recorrer un área conocida y convertir ese dato a litros por hectárea.

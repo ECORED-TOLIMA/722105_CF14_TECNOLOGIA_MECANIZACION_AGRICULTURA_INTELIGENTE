@@ -19,7 +19,7 @@
       .col-sm-6.col-lg-3.mb-4.mb-lg-0
         .tarjeta.tema1-tarjeta-jornada.p-4.h-100
           figure.mb-3
-            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img2.svg', alt='Bandejas con plántulas que representan la planeación de la temporada')
+            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img2.svg', alt='')
             img.tema1-icono.tema1-icono--hover(src='@/assets/curso/temas/t1/img2_1.svg', alt='', aria-hidden='true')
           h4.text-center Al planear la temporada
           p.mb-0 Se define qué cultivo se sembrará, en cuáles lotes y cuántas hectáreas se destinarán a la labor. Con esta información se estiman las necesidades de semilla, maquinaria y personal.
@@ -27,7 +27,7 @@
       .col-sm-6.col-lg-3.mb-4.mb-lg-0
         .tarjeta.tema1-tarjeta-jornada.p-4.h-100
           figure.mb-3
-            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img3.svg', alt='Planta y listas de verificación para preparar la jornada')
+            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img3.svg', alt='')
             img.tema1-icono.tema1-icono--hover(src='@/assets/curso/temas/t1/img3_1.svg', alt='', aria-hidden='true')
           h4.text-center Antes de la jornada
           p.mb-0 Se confirma la disponibilidad de los insumos y del equipo. También se asignan los responsables, se organiza el abastecimiento y se establece el orden previsto de los lotes.
@@ -35,7 +35,7 @@
       .col-sm-6.col-lg-3.mb-4.mb-sm-0
         .tarjeta.tema1-tarjeta-jornada.p-4.h-100
           figure.mb-3
-            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img4.svg', alt='Técnica de campo verificando las condiciones al iniciar la jornada')
+            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img4.svg', alt='')
             img.tema1-icono.tema1-icono--hover(src='@/assets/curso/temas/t1/img4_1.svg', alt='', aria-hidden='true')
           h4.text-center Al iniciar la jornada
           p.mb-0 Se comprueba si las condiciones del suelo permiten comenzar en el lote programado. Si el terreno está demasiado húmedo, se evalúa si otro lote está en condiciones adecuadas o si es necesario aplazar la labor.
@@ -43,7 +43,7 @@
       .col-sm-6.col-lg-3
         .tarjeta.tema1-tarjeta-jornada.p-4.h-100
           figure.mb-3
-            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img5.svg', alt='Lote cultivado que representa el cierre y registro de la jornada')
+            img.tema1-icono.tema1-icono--base(src='@/assets/curso/temas/t1/img5.svg', alt='')
             img.tema1-icono.tema1-icono--hover(src='@/assets/curso/temas/t1/img5_1.svg', alt='', aria-hidden='true')
           h4.text-center Al cerrar la jornada
           p.mb-0 Se registra el área sembrada, se compara con lo programado y se anotan las novedades. Si quedan hectáreas pendientes, se actualiza la programación de las jornadas siguientes.
@@ -94,13 +94,13 @@
 
     .row.g-0.tema1-ventana.mb-4
       .col-lg-5
-        img.tema1-ventana__imagen(src='@/assets/curso/temas/t1/img7.png', alt='Personal de campo revisando un cultivo durante la planeación de la siembra')
+        img.tema1-ventana__imagen(src='@/assets/curso/temas/t1/img7.png', alt='')
       .col-lg-7
         .tema1-ventana__contenido.p-4.h-100
           p La ventana de siembra es el periodo recomendado para establecer un cultivo en una zona. Para definirla se tienen en cuenta el calendario agrícola, el comportamiento del clima, los requerimientos del cultivo y las recomendaciones técnicas de la región. Su propósito es ubicar el establecimiento del cultivo en condiciones favorables para su desarrollo.
           .row
             .col-auto.d-none.d-lg-block
-              img.tema1-dia-icono(src='@/assets/curso/temas/t1/img8.svg', alt='Día soleado y cultivo en crecimiento')
+              img.tema1-dia-icono(src='@/assets/curso/temas/t1/img8.svg', alt='')
             .col
               p.mb-0 Dentro de esa ventana, un día apto es aquel en el que las condiciones del lote permiten sembrar. Una fecha puede estar dentro del periodo recomendado y, aun así, ser poco adecuada para trabajar si una lluvia reciente dejó el terreno demasiado húmedo. La ventana sirve para organizar la labor con anticipación. La revisión del lote ayuda a decidir si puede ejecutarse en la jornada prevista.
 
@@ -114,7 +114,7 @@
         .crd_hover_txt(tabindex='0', role='group', aria-label='Orden de los lotes')
           .crd_hover_txt--img
             figure
-              img(src='@/assets/curso/temas/t1/img9.png', alt='Trabajadora revisando las condiciones del terreno en un lote')
+              img(src='@/assets/curso/temas/t1/img9.png', alt='')
           .crd_hover_txt--body
             h5.t1.mb-3 Orden de los lotes
             h5.t2.mb-3 Orden de los lotes
@@ -124,7 +124,7 @@
         .crd_hover_txt(tabindex='0', role='group', aria-label='Área por jornada')
           .crd_hover_txt--img
             figure
-              img(src='@/assets/curso/temas/t1/img10.png', alt='Lote organizado en surcos para calcular el área de trabajo')
+              img(src='@/assets/curso/temas/t1/img10.png', alt='')
           .crd_hover_txt--body
             h5.t1.mb-3 Área por jornada
             h5.t2.mb-3 Área por jornada
@@ -134,7 +134,7 @@
         .crd_hover_txt(tabindex='0', role='group', aria-label='Margen para imprevistos')
           .crd_hover_txt--img
             figure
-              img(src='@/assets/curso/temas/t1/img11.png', alt='Lote con acumulación de agua después de una lluvia')
+              img(src='@/assets/curso/temas/t1/img11.png', alt='')
           .crd_hover_txt--body
             h5.t1.mb-3 Margen para imprevistos
             h5.t2.mb-3 Margen para imprevistos
@@ -147,7 +147,7 @@
     p.mb-4 El cálculo de recursos comienza con el área por sembrar, la población objetivo y el tiempo disponible. La población objetivo indica cuántas plantas se espera establecer por hectárea. Para calcular la cantidad de semilla se consideran también el porcentaje de germinación del lote de semillas y las pérdidas previstas en campo. La planeación incluye el fertilizante previsto, el personal, el combustible y el tiempo necesario para ejecutar la labor.
 
     .tema1-seleccion-equipo.mb-4
-      img.tema1-seleccion-equipo__imagen(src='@/assets/curso/temas/t1/img12.png', alt='Tractor y equipo de cómputo utilizados para planear la labor en un cultivo')
+      img.tema1-seleccion-equipo__imagen(src='@/assets/curso/temas/t1/img12.png', alt='')
       .tema1-seleccion-equipo__contenido.p-4
         p.mb-0 La selección preliminar de equipos permite identificar qué combinación de tractor, sembradora y equipos de apoyo se ajusta al trabajo. Se consideran el cultivo, el sistema de dosificación, la distancia entre surcos, las condiciones del terreno y la capacidad efectiva de la sembradora. También se revisan la compatibilidad con el tractor, el estado del equipo, sus necesidades de mantenimiento y las fechas en que estará disponible.
 
@@ -159,7 +159,7 @@
     .tema1-ejemplo-lote.p-4.mb-4
       .row.align-items-stretch.justify-content-center
         .col-lg-4.col-8.mb-4.mb-lg-0
-          img(src='@/assets/curso/temas/t1/img13.png', alt='Cultivo de maíz con representación gráfica de datos para la planeación')
+          img(src='@/assets/curso/temas/t1/img13.png', alt='')
         .col-lg-7
           p Una finca debe sembrar #[strong 24 hectáreas de maíz] y dispone de una sembradora con una capacidad efectiva estimada de #[strong 0,8 hectáreas por hora]. Para determinar el tiempo necesario, se divide el área entre la capacidad efectiva del equipo:
           .tema1-calculo.p-4.mb-3
@@ -182,7 +182,7 @@
 
     .row.align-items-stretch.justify-content-center.mb-4
       .col-lg-5.col-8.mb-4.mb-lg-0
-        img(src='@/assets/curso/temas/t1/img14.png', alt='Persona calculando los recursos necesarios para una jornada de siembra')
+        img(src='@/assets/curso/temas/t1/img14.png', alt='')
       .col-lg-7
         p El área que se espera sembrar en una jornada permite calcular cuánta semilla y cuánto fertilizante deben estar disponibles. En el caso del maíz, si la sembradora cubre 0,8 ha/h y se dispone de 7 horas de trabajo, el área prevista es de 5,6 ha. Con una necesidad de 24 kg de semilla por hectárea, se requieren 134,4 kg de semilla para esa jornada. Si la dosis prevista de fertilizante es de 120 kg/ha, también se necesitan 672 kg de producto.
         .cajon.color-primario.p-4.mb-4
@@ -209,7 +209,7 @@
 
     .row.align-items-center.justify-content-center.mb-4
       .col-auto.mb-3.mb-md-0.d-none.d-lg-block
-        img.tema1-decisiones__icono(src='@/assets/curso/temas/t1/img19.svg', alt='Decisiones de seguridad incorporadas al plan de trabajo')
+        img.tema1-decisiones__icono(src='@/assets/curso/temas/t1/img19.svg', alt='')
       .col-md-9
         .tema1-decisiones__texto.p-3
           p.mb-0 Estas decisiones se incorporan al plan de trabajo al definir qué recursos se necesitan, quién verifica su disponibilidad y qué condiciones deben comprobarse antes de comenzar.
@@ -221,7 +221,7 @@
 
     .row.align-items-stretch
       .col-lg-4.mb-4.mb-lg-0
-        img.tema1-proteccion-imagen(src='@/assets/curso/temas/t1/img20.png', alt='Mano protegida con guante manipulando un producto para uso agrícola')
+        img.tema1-proteccion-imagen(src='@/assets/curso/temas/t1/img20.png', alt='')
       .col-lg-8
         .cajon.color-secundario.p-4.mb-4
           p.mb-0 La protección se define según el producto y la tarea. Durante el almacenamiento se comprueban el estado de los envases, la legibilidad de las etiquetas y las condiciones del lugar. En la preparación de una mezcla puede haber contacto con el producto concentrado. Durante la aplicación y la limpieza se consideran la exposición al líquido pulverizado, las salpicaduras y los residuos que quedan en el equipo.
@@ -237,11 +237,11 @@
           p La normativa ambiental establece disposiciones para proteger los recursos naturales, prevenir la contaminación y gestionar los residuos. En una jornada de siembra, su aplicación comienza al prever los lugares de abastecimiento, las condiciones de almacenamiento temporal y la ruta de entrega de los residuos que se generen. Organizar estas tareas desde el inicio facilita la separación de los materiales en el lugar donde se producen.
           .row.align-items-center
             .col-auto.d-none.d-lg-block
-              img.tema1-ambiental__icono(src='@/assets/curso/temas/t1/img21.svg', alt='Clasificación y manejo adecuado de residuos')
+              img.tema1-ambiental__icono(src='@/assets/curso/temas/t1/img21.svg', alt='')
             .col
               p.mb-0 Para elegir la ruta de manejo, se identifica el residuo y se comprueba si estuvo en contacto con alguna sustancia peligrosa. La tabla 2 presenta ejemplos de residuos que pueden generarse durante el alistamiento o la ejecución de la siembra y muestra cómo cambia su manejo según la clasificación:
       .col-lg-5
-        img.tema1-ambiental__imagen(src='@/assets/curso/temas/t1/img22.png', alt='Productora rural revisando criterios ambientales para la actividad agrícola')
+        img.tema1-ambiental__imagen(src='@/assets/curso/temas/t1/img22.png', alt='')
 
     .titulo-sexto.color-acento-contenido
       h5 Tabla 2.
@@ -283,7 +283,7 @@
 
     .row.align-items-center.mb-4
       .col-auto.d-none.d-lg-block
-        img.tema1-agroinsumos-icono(src='@/assets/curso/temas/t1/img24.svg', alt='Selección de productos e insumos agrícolas')
+        img.tema1-agroinsumos-icono(src='@/assets/curso/temas/t1/img24.svg', alt='')
       .col
         p.mb-0 Los agroinsumos son productos que se utilizan para atender necesidades del cultivo, como aportar nutrientes, proteger las plantas o complementar una aplicación. Pueden clasificarse según su finalidad, composición, formulación y forma de uso. La selección parte del diagnóstico del lote y de la identificación del producto adecuado para el cultivo y el objetivo de la labor.
 
@@ -296,7 +296,7 @@
 
     .row.align-items-stretch.justify-content-center.mb-4
       .col-lg-4.col-8.mb-4.mb-lg-0
-        img(src='@/assets/curso/temas/t1/img25.png', alt='Persona con guantes revisando el envase de un producto agrícola')
+        img(src='@/assets/curso/temas/t1/img25.png', alt='')
       .col-lg-8
         AcordionA.tema1-acordeon(tipo='b', clase-tarjeta='tarjeta tema1-acordeon__tarjeta')
           .row(titulo='Etiqueta e información toxicológica')
@@ -324,7 +324,7 @@
         .tema1-decisiones__texto.p-2.px-4
           p.mb-0 El contenido de humedad del suelo se revisa para determinar si el equipo puede transitar y, cuando la aplicación se dirige al suelo, si las condiciones son adecuadas para el producto. En una aplicación foliar también se observa si hay rocío o agua sobre las hojas. Estas comprobaciones se actualizan durante la jornada cuando cambian las condiciones.
       .col-lg-1.d-none.d-lg-block
-        img.tema1-decisiones__icono(src='@/assets/curso/temas/t1/img26.svg', alt='Verificación de las condiciones del cultivo antes de la aplicación')
+        img.tema1-decisiones__icono(src='@/assets/curso/temas/t1/img26.svg', alt='')
 
     .titulo-pastilla.tema1-pastilla.mb-4
       .tema1-pastilla__icono
@@ -333,14 +333,14 @@
 
     .row.g-0.tema1-ejemplo-aplicacion.mb-4
       .col-lg-4
-        img.tema1-ejemplo-aplicacion__imagen(src='@/assets/curso/temas/t1/img27.png', alt='Cultivo de maíz en condiciones de campo')
+        img.tema1-ejemplo-aplicacion__imagen(src='@/assets/curso/temas/t1/img27.png', alt='')
       .col-lg-8
         .tema1-ejemplo-aplicacion__texto.p-4.h-100
           p.mb-0 La finca tiene programada una aplicación foliar. Al llegar al lote, el viento cambia de dirección y se orienta hacia una zona sensible. Además, se pronostica lluvia durante el periodo que exige la etiqueta. Con estos datos, el responsable aplaza la preparación de la mezcla y vuelve a revisar las condiciones antes de reprogramar la labor. Registra el motivo del aplazamiento para que el personal y los insumos estén disponibles cuando se pueda trabajar.
 
     .row.g-0.tema2-reflexion.mb-4
       .col-lg-1.tema2-reflexion__icono.p-3
-        img(src='@/assets/curso/temas/t2/img23.svg', alt='Persona analizando información para tomar una decisión')
+        img(src='@/assets/curso/temas/t2/img23.svg', alt='')
       .col.tema2-reflexion__contenido.p-4
           h5 Para reflexionar
           p.mb-0 Una finca debe sembrar 24 hectáreas de maíz y ya tiene el personal, la semilla y la maquinaria listos. Sin embargo, una lluvia durante la noche dejó el primer lote demasiado húmedo para el tránsito de la sembradora. ¿Qué información revisaría antes de decidir si inicia en otro lote o aplaza la jornada? ¿Qué ajustes haría al plan para aprovechar los días aptos y proteger al personal y al suelo?
