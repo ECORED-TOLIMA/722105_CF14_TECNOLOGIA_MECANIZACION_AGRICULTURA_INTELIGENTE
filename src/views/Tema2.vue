@@ -19,10 +19,10 @@
       h2 2.1 Semilla: concepto, partes, tipos, selección y clasificación
 
     .row.align-items-center.justify-content-center.mb-4
-      .col-auto.mb-3.mb-md-0
+      .col-lg-1.mb-3.mb-md-0.d-none.d-lg-block
         img.tema2-icono(src='@/assets/curso/temas/t2/img2.svg', alt='Semilla y estructuras relacionadas con su desarrollo')
-      .col-md-10
-        .tema2-nota.p-4
+      .col-lg-11
+        .tema2-nota.p-2.px-4
           p.mb-0 La semilla es la estructura que contiene el embrión de una planta. En condiciones favorables, ese embrión puede desarrollarse y dar origen a una nueva planta. En la producción agrícola, el material elegido para sembrar debe responder a las condiciones del terreno, al propósito del cultivo y al sistema de siembra disponible.
 
     p.mb-4 La tabla 3 explica qué función cumple cada parte de la semilla y cómo se relaciona con su revisión, su manejo o su germinación. Esta distinción ayuda a entender por qué la apariencia externa aporta información sobre el estado físico, mientras que la capacidad de producir una plántula normal se evalúa mediante un ensayo:
@@ -59,11 +59,13 @@
 
     p.mb-4 Antes de cargar la tolva, conviene examinar una muestra para identificar semillas partidas, impurezas o diferencias marcadas de tamaño. La siguiente figura ilustra esta revisión inicial:
 
-    .titulo-sexto.color-acento-contenido
-      h5 Figura 2.
-      span Revisión visual de una muestra de semillas de maíz
-    figure
-      img.tema2-figura-semillas(src='@/assets/curso/temas/t2/img3.png', alt='Técnica revisando visualmente una muestra de semillas de maíz junto a una balanza y registros')
+    .row.justify-content-center.align-items-center
+      .col-lg-10
+        .titulo-sexto.color-acento-contenido
+          h5 Figura 2.
+          span Revisión visual de una muestra de semillas de maíz
+        figure
+          img.tema2-figura-semillas(src='@/assets/curso/temas/t2/img3.png', alt='Técnica revisando visualmente una muestra de semillas de maíz junto a una balanza y registros')
 
     Separador
     #t_2_2.titulo-segundo.color-acento-contenido(data-aos="fade-left")
@@ -128,11 +130,11 @@
 
     p.mb-4 Lo anterior da como resultado lo siguiente:
 
-    .row.align-items-start.mb-5
+    .row.align-items-start
       .col-lg-5.mb-4.mb-lg-0
         img.tema2-prueba-germinacion-imagen(src='@/assets/curso/temas/t2/img9.png', alt='Semilla de maíz germinada utilizada para ilustrar el procedimiento')
       .col-lg-7
-        LineaTiempoD.color-primario.tema2-linea-tiempo
+        LineaTiempoD.color-acento-botones.tema2-linea-tiempo
           .row(numero='1', titulo='Identificar y tomar la muestra')
             .col-12
               p.mb-0 Registrar el cultivo, el material y el número de lote. Tomar porciones de distintos puntos del material para que la muestra represente el lote de semillas. Evitar escoger solo las semillas de mejor apariencia.
@@ -160,10 +162,10 @@
       h2 2.4 Cálculo e interpretación del porcentaje de germinación
 
     .row.align-items-center.justify-content-center.mb-4
-      .col-auto.mb-3.mb-md-0
+      .col-lg-1.mb-3.mb-md-0.d-none.d-lg-block
         img.tema2-icono(src='@/assets/curso/temas/t2/img10.svg', alt='Cálculo del porcentaje de germinación de las semillas')
-      .col-md-10
-        .tema2-nota.p-4
+      .col-lg-11
+        .tema2-nota.p-3
           p.mb-0 Para calcular el porcentaje de germinación, se divide el número de plántulas normales entre el total de semillas evaluadas y se multiplica por 100. Cuando las repeticiones tienen el mismo número de semillas, también se puede obtener el resultado promediando sus porcentajes.
 
     p.mb-4 La tabla 4 muestra cómo registrar el conteo completo de una prueba orientativa de maíz. Las columnas de plántulas anormales y semillas sin germinar permiten comprobar que todas las semillas evaluadas quedaron registradas. El porcentaje de germinación se calcula con la columna de plántulas normales:
@@ -232,13 +234,15 @@
           p.mb-0 Los resultados de las repeticiones se ubican entre el 88 % y el 92 %. Si una repetición arroja un valor muy diferente de las demás, se revisan el muestreo, las condiciones del ensayo y el conteo antes de usar el promedio para tomar decisiones. También se contrasta el resultado con el dato del rótulo y con los criterios técnicos aplicables al cultivo.
         p.mb-0 En campo, la humedad, la profundidad de siembra y el estado de la superficie pueden afectar la emergencia. Por eso, la población que se establece puede diferir de la estimada a partir de la prueba. Una visita al lote permite observar dónde aparecen los espacios vacíos y orientar la revisión de sus posibles causas, como se muestra en la siguiente figura:
       .col-lg-5
-        img.tema2-resultados-imagen(src='@/assets/curso/temas/t2/img11.png', alt='Semillas de maíz en diferentes etapas de germinación sobre papel húmedo')
+        img(src='@/assets/curso/temas/t2/img11.png', alt='Semillas de maíz en diferentes etapas de germinación sobre papel húmedo')
 
-    .titulo-sexto.color-acento-contenido
-      h5 Figura 3.
-      span Observación de la emergencia de plántulas de maíz en campo
-    figure.mb-5
-      img.tema2-figura-emergencia(src='@/assets/curso/temas/t2/img12.png', alt='Técnica observando la emergencia de plántulas de maíz en un lote')
+    .row.justify-content-center.align-items-center
+      .col-lg-10
+        .titulo-sexto.color-acento-contenido
+          h5 Figura 3.
+          span Observación de la emergencia de plántulas de maíz en campo
+        figure
+          img.tema2-figura-emergencia(src='@/assets/curso/temas/t2/img12.png', alt='Técnica observando la emergencia de plántulas de maíz en un lote')
 
     Separador
     #t_2_5.titulo-segundo.color-acento-contenido(data-aos="fade-left")
@@ -272,7 +276,7 @@
           .col-lg-7
             p.mb-0 Es la cantidad de plantas que se espera establecer por unidad de superficie, generalmente expresada en plantas por hectárea. Se define según el cultivo, la variedad o el híbrido y las condiciones del lote, como la disponibilidad de agua y la fertilidad del suelo. La población objetivo sirve de punto de partida para calcular cuántas semillas se deben depositar, considerando su germinación y las pérdidas previstas en campo.
 
-    .tema2-ejemplo-parametros.p-4.mb-5
+    .tema2-ejemplo-parametros.p-4
       p.mb-0 Por ejemplo, si se programa una densidad de 75.000 semillas por hectárea con surcos separados 0,80 metros, cada hectárea contiene 12.500 metros lineales de surco. Al dividir las 75.000 semillas entre los 12.500 metros, se obtiene una meta de 6 semillas por metro de surco, equivalente a una separación promedio de 16,7 centímetros entre semillas.
 
     Separador
@@ -284,7 +288,7 @@
         .tema2-perdidas__contenido.p-4.h-100
           p Las pérdidas por germinación corresponden, para efectos del cálculo, a la proporción de semillas que no produjo plántulas normales en la prueba. Las pérdidas en campo corresponden a la proporción adicional que se estima que no llegará a establecerse debido a las condiciones del terreno o de la operación. En este ejercicio, la pérdida en campo se aplica a la proporción de semillas que, según la prueba, produciría plántulas normales.
           .row.align-items-center
-            .col-auto.mb-3.mb-sm-0
+            .col-auto.mb-3.mb-sm-0.d-none.d-lg-block
               img.tema2-perdidas__icono(src='@/assets/curso/temas/t2/img17.svg', alt='Representación de un conjunto de semillas')
             .col-sm
               p.mb-0 El peso de mil semillas expresa en gramos cuánto pesan mil semillas del lote. Permite convertir una densidad expresada en semillas por hectárea a una cantidad en kilogramos. Esta conversión resulta útil para calcular la compra, distribuir las bolsas entre lotes y planear el abastecimiento de la sembradora.
@@ -333,8 +337,8 @@
       p.mb-0 La densidad calculada permite programar el equipo y la cantidad en kilogramos permite planear el abastecimiento. Si se cambia de lote de semillas, se revisan su germinación y su peso de mil semillas, ya que ambos datos pueden modificar la cantidad requerida.
 
     .row.g-0.tema2-reflexion.mb-4
-      .col-sm-auto.tema2-reflexion__icono.p-4
-        img(src='@/assets/curso/temas/t2/img23.svg', alt='Persona analizando información para tomar una decisión')
+      .col-lg-1.tema2-reflexion__icono.p-3
+        img(src='@/assets/curso/temas/t2/img23.svg', alt='')
       .col.tema2-reflexion__contenido.p-4
         h5 Para reflexionar
         p.mb-0 Una finca obtiene el mismo porcentaje de germinación en dos lotes de semillas de maíz. Después de la siembra, uno de los lotes de terreno presenta una emergencia uniforme y el otro tiene varios tramos de surco sin plantas. ¿Qué información revisaría sobre la profundidad, la distribución de las semillas y las condiciones del suelo antes de decidir si aumenta la densidad para la próxima siembra?

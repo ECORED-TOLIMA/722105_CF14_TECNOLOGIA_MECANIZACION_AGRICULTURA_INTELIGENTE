@@ -88,8 +88,19 @@ figcaption
   background-repeat: no-repeat
   background-position: center
   background-size: cover
+  margin-inline: -3.5rem !important
+  @media (max-width: $bp-max-sm)
+    margin-inline: -1.5rem !important
 .BGF04
   background-image: url("../assets/curso/temas/bg/imgfondo4.png")
+  background-repeat: no-repeat
+  background-position: center
+  background-size: cover
+  margin-inline: -3.5rem !important
+  @media (max-width: $bp-max-sm)
+    margin-inline: -1.5rem !important
+.BGF05
+  background-image: url("../assets/curso/temas/bg/imgfondo5.png")
   background-repeat: no-repeat
   background-position: center
   background-size: cover
@@ -876,6 +887,114 @@ figcaption
 
   .bloque-texto-g__img
     background-image: url('../assets/curso/temas/t3/img1.png')
+
+.tema3-bloque-aplicacion
+  background-color: $color-adicional-2
+
+  .bloque-texto-g__img
+    background-image: url('../assets/curso/temas/t3/img26.png')
+
+.tema3-equipo-imagen,
+.tema3-seleccion-imagen,
+.tema3-mantenimiento-imagen
+  display: block
+  width: 100%
+  height: 100%
+  object-fit: cover
+
+.tema3-equipo-imagen
+  min-height: 22rem
+
+.tema3-seleccion-imagen
+  min-height: 24rem
+
+.tema3-mantenimiento-imagen
+  min-height: 20rem
+
+.tema3-figura-tren
+  display: block
+  width: 100%
+  height: auto
+
+.tema3-metodos
+  background-color: #A0E57E
+  background-image: url('../assets/curso/temas/bg/imgfondo3.png')
+  background-position: center
+  background-size: cover
+
+.tema3-metodo-slide
+  min-height: 29rem
+  border-radius: 1.5rem
+  background-color: $white
+
+.tema3-metodo-imagen
+  display: block
+  width: 100%
+  max-height: 21rem
+  object-fit: cover
+
+.tema3-pastilla
+  padding-left: 0
+
+  &__icono
+    display: flex
+    flex: 0 0 50px
+    align-items: center
+    justify-content: center
+    width: 50px
+    height: 50px
+    margin-left: -8px
+    border-radius: 50%
+    background-color: $color-adicional-2
+
+    i
+      color: $white
+      font-size: 1.5rem
+
+.tema3-ejemplo-dosificacion
+  background-color: #EEFFDB
+
+  &__imagen
+    display: block
+    width: 100%
+    height: 100%
+    min-height: 22rem
+    object-fit: cover
+
+  &__destacado
+    background-color: #C2F6A0
+
+.tema3-paso-icono
+  display: block
+  width: 8rem
+  max-width: 100%
+  margin-right: auto
+  margin-left: auto
+
+.tema3-linea-calibracion
+  .linea-tiempo-e__item__header::before
+    border-color: #C7CCD1
+
+  &__imagen
+    display: block
+    width: 129px
+    max-width: 100%
+    margin-right: auto
+    margin-left: auto
+
+@media (max-width: $bp-max-md)
+  .tema3-equipo-imagen,
+  .tema3-seleccion-imagen,
+  .tema3-mantenimiento-imagen
+    height: auto
+    min-height: 0
+
+  .tema3-metodo-slide
+    min-height: 0
+
+  .tema3-ejemplo-dosificacion__imagen
+    height: auto
+    min-height: 0
 
 .tema3-piloto-imagen
   display: block
@@ -1708,3 +1827,48 @@ figcaption
   text-align: left
 
 
+//- Modulo crd x4 (1)
+.crd
+  &.brd--rad
+    border-radius: 20px 
+  &.crd--grayGrad
+    padding: 2.4rem
+    height: 100%
+    background-image: url("../assets/curso/temas/t2/fondo-tarjeta-1.png")
+    background-size: cover
+    background-repeat: no-repeat
+    background-position: center
+    border-radius: 15px    
+    box-shadow: 0 10px 20px rgba(0,0,0,0.19), 0 6px 6px rgba(0,0,0,0.23)
+    &:hover      
+      background-image: url("../assets/curso/temas/t2/fondo-tarjeta-2.png")
+      background-size: cover
+      background-repeat: no-repeat
+      background-position: center
+      h5
+        color: $black !important
+      .bottomCircle
+        &::before
+          background-color: #FEB241
+  &.crd--blue
+    background-color: #69D7E5
+  &.crd--border
+    border: 4px solid $color-acento-botones
+    border-radius: 20px
+.bottomCircle
+  position: relative
+  & > *
+    position: relative
+  &::before
+    content: ""
+    position: absolute
+    top: 50%
+    left: 50%
+    transform: translate(-50%,-50%)
+    width: 100px
+    height: 100px
+    background-color:#982C03
+    border-radius: 999px
+//- Modulo medidas imagenes
+.img80
+  width: 80px 
