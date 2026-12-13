@@ -1597,17 +1597,17 @@ figcaption
   .bloque-texto-g__img
     background-image: url('../assets/curso/temas/t5/img1.png')
 
-.tema5-bloque-mejoramiento
+.tema5-bloque-comprobacion
   background-color: $color-adicional-2
 
   .bloque-texto-g__img
-    background-image: url('../assets/curso/temas/t5/img14.png')
+    background-image: url('../assets/curso/temas/t5/img16.png')
 
-.tema5-bloque-normativa
-  background-color: $color-adicional-2
-
-  .bloque-texto-g__img
-    background-image: url('../assets/curso/temas/t5/img26.png')
+.tema5-seccion-imagen
+  display: block
+  width: 100%
+  height: 100%
+  object-fit: cover
 
 .tema5-numerada--salmon
   border-color: #FFA394
@@ -1617,7 +1617,8 @@ figcaption
 
 .tema5-reflexion
   overflow: hidden
-  background-color: #F8EDD3
+  background-color: $color-adicional-2
+  color: $white
 
   &__imagen
     display: block
@@ -1626,7 +1627,17 @@ figcaption
     object-fit: cover
 
   &__titulo
-    background-color: $color-acento-contenido
+    display: flex
+    align-items: center
+    justify-content: center
+    background-color: $color-primario
+
+    img
+      width: 60px
+      max-width: 100%
+
+  &__contenido h5
+    color: $white
 
 .tema5-enlace
   background-color: #E8D6D6
@@ -1685,9 +1696,45 @@ figcaption
     margin: 0 auto
 
 .tema5-pastilla
+  padding-left: 0
   border-radius: 2rem
   background-color: #FFC96D
   text-align: center
+
+  &__icono
+    display: flex
+    flex: 0 0 50px
+    align-items: center
+    justify-content: center
+    width: 50px
+    height: 50px
+    margin-left: -8px
+    border-radius: 50%
+    background-color: $color-adicional-2
+
+    i
+      color: $white
+      font-size: 1.5rem
+
+.tema5-paso-icono
+  display: block
+  width: 129px
+  max-width: 100%
+  margin: 0 auto
+
+.tema5-acordeon
+  &__tarjeta
+    background-color: #E8D6D6
+
+  &__imagen
+    display: block
+    width: 100%
+
+.tema5-instructora
+  display: block
+  width: 100%
+  max-width: 394px
+  margin: 0 auto
 
 .tema5-fondo-pasos
   margin-inline: -3.5rem !important
@@ -1713,42 +1760,66 @@ figcaption
   background-color: #E8CB91
 
 // Tema 6
-.tema6-bloque-apertura
+.tema6-apertura
+  overflow: hidden
+  background-color: #C2F6A0
+
+  &__imagen
+    display: block
+    width: 100%
+
+.tema6-bloque-verificacion
   background-color: $color-adicional-2
 
   .bloque-texto-g__img
-    background-image: url('../assets/curso/temas/t6/img1.png')
+    background-image: url('../assets/curso/temas/t6/img2.png')
 
-.tema6-bloque-informes
+.tema6-bloque-registros
   background-color: $color-adicional-2
 
   .bloque-texto-g__img
-    background-image: url('../assets/curso/temas/t6/img21.png')
+    background-image: url('../assets/curso/temas/t6/img11.png')
 
-.tema6-indicador
+.tema6-nota
+  background-color: #C2F6A0
+
   &__icono
     display: block
-    width: 150px
+    width: 84px
     max-width: 100%
     margin: 0 auto
 
-  &__contenido
-    border-radius: 1.5rem
-    background-color: #F8EDD3
-
-  &__formula
-    background-color: $white
-    box-shadow: 0 .2rem .45rem rgba($black, .16)
-    text-align: center
-
-    h4
-      font-size: $h5-font-size
-      overflow-wrap: anywhere
-
 .tema6-pastilla
+  padding-left: 0
   border-radius: 2rem
   background-color: #FFC96D
   text-align: center
+
+  &__icono
+    display: flex
+    flex: 0 0 50px
+    align-items: center
+    justify-content: center
+    width: 50px
+    height: 50px
+    margin-left: -8px
+    border-radius: 50%
+    background-color: $color-adicional-2
+
+    i
+      color: $white
+      font-size: 1.5rem
+
+.tema6-muestreo-imagen,
+.tema6-mejora-imagen
+  display: block
+  width: 100%
+  height: 100%
+  object-fit: cover
+
+.tema6-acordeon
+  &__tarjeta
+    background-color: #E8D6D6
 
 .tema6-ejemplo
   background-color: #EEFFDB
@@ -1764,9 +1835,77 @@ figcaption
     background-color: $white
     box-shadow: 0 .2rem .45rem rgba($black, .16)
 
-.tema6-lista
-  .fa-seedling
-    color: #FEB241
+.tema6-tabla
+  thead
+    background-color: #FFE8CE
+
+  tbody tr:nth-child(odd)
+    background-color: #F6F6F6
+
+  tbody tr:nth-child(even)
+    background-color: $white
+
+  table
+    min-width: 820px
+
+.tema6-slyder
+  padding: 2rem
+  background-color: #FFE8CE
+
+  .slyder-b__img
+    height: 22rem
+
+    img
+      object-fit: cover
+
+.tema6-conectadas
+  overflow: hidden
+  border-radius: 1rem
+
+  &__tarjeta
+    height: 100%
+
+    &--verde
+      background-color: #C2F6A0
+
+    &--beige
+      background-color: #E8CB91
+
+    &--naranja
+      background-color: #FFC96D
+
+    &--salmon
+      background-color: #FFA698
+
+  &__imagen
+    display: block
+    width: 98px
+    max-width: 100%
+    margin: 0 auto
+
+.tema6-instructor
+  display: block
+  width: 100%
+  max-width: 394px
+  margin: 0 auto
+
+.tema6-reflexion
+  overflow: hidden
+  background-color: $color-adicional-2
+  color: $white
+
+  &__icono
+    display: flex
+    align-items: center
+    justify-content: center
+    background-color: $color-primario
+
+    img
+      width: 60px
+      max-width: 100%
+
+  &__contenido h5
+    color: $white
 
 /**************************************************************/
 /*Media Queries*/
@@ -1999,3 +2138,39 @@ figcaption
 //- Modulo medidas imagenes
 .img80
   width: 80px 
+.avatar
+  position: absolute
+  bottom: 0
+  right: -4rem
+  z-index: 1
+  @media (max-width: 1000px)
+    display: none
+.crd--avatarHorizontal
+  position: relative
+  padding-right: 12rem
+  & > *
+    position: relative
+  h5
+    color: #000000
+  p
+    margin-bottom: 0
+  &::before
+    position: absolute
+    content: ''
+    top: 0
+    right: 0
+    width: calc( 100% - 60px)
+    height: 100%
+    background-color: #F8EDD3
+  @media (max-width: 1000px)
+    padding-right: 2rem
+
+.crd--first, .crd--last
+  &::before
+    background-color: #EEFFDB!important
+.crd--first
+  &::before
+    border-top-left-radius: 30px
+.crd--last
+  &::before
+    border-bottom-left-radius: 30px

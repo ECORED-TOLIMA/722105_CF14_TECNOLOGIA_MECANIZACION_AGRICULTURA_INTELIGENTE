@@ -230,7 +230,7 @@ export default {
           {
             numero: '5.4',
             titulo:
-              'Configuración del sistema: técnicas, procedimientos, criterios de operación, firmware y software',
+              'Configuración del sistema: técnicas, procedimientos, criterios de operación, <em>firmware</em> y <em>software</em>',
             hash: 't_5_4',
           },
           {

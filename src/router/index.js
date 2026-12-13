@@ -96,6 +96,14 @@ const router = createRouter({
       name: 'creditos',
       component: Creditos,
     },
+    {
+      path: '/validacioncontenido',
+      name: 'validacioncontenido',
+      component: () =>
+        import(
+          /* webpackChunkName: "validacion-contenido" */ '../views/validacioncontenido.vue'
+        ),
+    },
   ],
   scrollBehavior(to, from) {
     if (to.hash) {
