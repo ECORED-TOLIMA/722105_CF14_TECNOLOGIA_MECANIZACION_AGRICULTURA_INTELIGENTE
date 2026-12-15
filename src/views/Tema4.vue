@@ -37,9 +37,9 @@
           h5 Figura 6.
           span Recorrido de siembra en un lote rectangular
         figure.d-none.d-lg-block
-          img.w-100(src='@/assets/curso/temas/t4/img6.svg', alt='Recorrido de siembra con pasadas paralelas y cabeceras para las maniobras en un lote rectangular')
+          img.w-100(src='@/assets/curso/temas/t4/img6.svg', alt='Figura 6 que muestra un lote rectangular en una toma desde arriba, con pasadas paralelas, flechas en sentidos opuestos y una cabecera en cada extremo para las maniobras.')
         figure.d-block.d-lg-none
-          img.w-100(src='@/assets/curso/temas/t4/img6_1.svg', alt='Recorrido de siembra con pasadas paralelas y cabeceras para las maniobras en un lote rectangular')
+          img.w-100(src='@/assets/curso/temas/t4/img6_1.svg', alt='Figura 6 que muestra un lote rectangular en una toma desde arriba, con pasadas paralelas, flechas en sentidos opuestos y una cabecera en cada extremo para las maniobras.')
 
     .titulo-pastilla.tema4-pastilla.mb-4
       .tema4-pastilla__icono
@@ -145,9 +145,9 @@
           h5 Figura 7.
           span Alerta en un monitor de siembra por línea
         figure.d-none.d-lg-block
-          img.w-100(src='@/assets/curso/temas/t4/img12.svg', alt='Monitor de siembra con una alerta de flujo en la línea 3 mientras las demás líneas permanecen cerca de la meta')
+          img.w-100(src='@/assets/curso/temas/t4/img12.svg', alt='Figura 7 que muestra un monitor de siembra con cuatro líneas. Tres se indican cerca de la meta y la línea 3 se destaca con la alerta Revisar flujo')
         figure.d-block.d-lg-none
-          img.w-100(src='@/assets/curso/temas/t4/img12_1.svg', alt='Monitor de siembra con una alerta de flujo en la línea 3 mientras las demás líneas permanecen cerca de la meta')
+          img.w-100(src='@/assets/curso/temas/t4/img12_1.svg', alt='Figura 7 que muestra un monitor de siembra con cuatro líneas. Tres se indican cerca de la meta y la línea 3 se destaca con la alerta Revisar flujo')
 
     p.mb-0 Ante esa alerta, se detiene e inmoviliza el conjunto para revisar el dosificador, el tubo de caída y el sensor de la línea indicada. Si el conteo en el surco confirma que faltan semillas, se corrige la causa y se vuelve a medir. Si el conteo coincide con la meta, se revisa la detección antes de modificar la dosis.
 

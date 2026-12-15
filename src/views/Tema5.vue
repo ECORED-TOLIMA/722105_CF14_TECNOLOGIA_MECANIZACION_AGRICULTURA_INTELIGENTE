@@ -35,9 +35,9 @@
           h5 Figura 8.
           span Mapa de prescripción del lote de maíz
         figure.d-none.d-md-block
-          img.w-100(src='@/assets/curso/temas/t5/img3.svg', alt='Mapa de prescripción del lote de maíz dividido en las zonas A, B y C, con densidades de 70.000, 75.000 y 80.000 semillas por hectárea')
+          img.w-100(src='@/assets/curso/temas/t5/img3.svg', alt='Figura 8 que muestra un lote de maíz dividido en tres zonas de manejo. La zona A tiene una prescripción de 70.000 semillas por hectárea, la zona B de 75.000 y la zona C de 80.000.')
         figure.d-block.d-md-none
-          img.w-100(src='@/assets/curso/temas/t5/img3_1.svg', alt='Mapa de prescripción del lote de maíz dividido en las zonas A, B y C, con densidades de 70.000, 75.000 y 80.000 semillas por hectárea')
+          img.w-100(src='@/assets/curso/temas/t5/img3_1.svg', alt='Figura 8 que muestra un lote de maíz dividido en tres zonas de manejo. La zona A tiene una prescripción de 70.000 semillas por hectárea, la zona B de 75.000 y la zona C de 80.000.')
 
     Separador
     #t_5_2.titulo-segundo.color-acento-contenido(data-aos="fade-left")

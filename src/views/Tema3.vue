@@ -86,9 +86,9 @@
           h5 Figura 4.
           span Tren de siembra de una sembradora de precisión
         figure.mb-4.d-none.d-lg-block
-          img(src='@/assets/curso/temas/t3/img9.svg', alt='Componentes del tren de siembra de una sembradora de precisión')
+          img(src='@/assets/curso/temas/t3/img9.svg', alt='Figura 4 que muestra, en vista lateral, el disco abresurcos, la rueda limitadora de profundidad, el tubo de caída y la rueda de cierre. En un corte del suelo se observa una semilla depositada debajo de la superficie. La flecha indica el sentido de avance hacia el disco abresurcos.')
         figure.mb-4.d-block.d-lg-none
-          img(src='@/assets/curso/temas/t3/img9_1.svg', alt='Componentes del tren de siembra de una sembradora de precisión')
+          img(src='@/assets/curso/temas/t3/img9_1.svg', alt='Figura 4 que muestra, en vista lateral, el disco abresurcos, la rueda limitadora de profundidad, el tubo de caída y la rueda de cierre. En un corte del suelo se observa una semilla depositada debajo de la superficie. La flecha indica el sentido de avance hacia el disco abresurcos.')
 
     .row.align-items-stretch.justify-content-center
       .col-lg-5.col-8.mb-4.mb-lg-0.order-2.order-lg-1
@@ -223,8 +223,8 @@
       .col-lg-10
         .titulo-sexto.color-acento-contenido.mb-3
           p.mb-0 #[b Figura 5.] Piñones y cadena de una transmisión mecánica
-        img.d-none.d-md-block.w-100(src='@/assets/curso/temas/t3/img17.svg', alt='Transmisión mecánica mediante una cadena que conecta un piñón conductor de 18 dientes con un piñón conducido de 24 dientes')
-        img.d-block.d-md-none.w-100(src='@/assets/curso/temas/t3/img17_1.svg', alt='Transmisión mecánica mediante una cadena que conecta un piñón conductor de 18 dientes con un piñón conducido de 24 dientes')
+        img.d-none.d-md-block.w-100(src='@/assets/curso/temas/t3/img17.svg', alt='Figura 5 que muestra una cadena que conecta un piñón conductor de 18 dientes, a la izquierda, con un piñón conducido de 24 dientes, a la derecha.')
+        img.d-block.d-md-none.w-100(src='@/assets/curso/temas/t3/img17_1.svg', alt='Figura 5 que muestra una cadena que conecta un piñón conductor de 18 dientes, a la izquierda, con un piñón conducido de 24 dientes, a la derecha.')
 
     p.mb-4 Con el mismo plato y el mismo avance por vuelta de la rueda, una relación total mayor hace que el dosificador gire más por metro recorrido. En una sembradora monograno, esto aumenta el número de sitios de siembra y reduce la distancia teórica entre ellos. Para estimar el avance real por vuelta, se mide la distancia recorrida durante varias vueltas completas de la rueda motriz en condiciones de trabajo y se divide entre el número de vueltas.
 

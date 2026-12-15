@@ -185,7 +185,7 @@
           h5 Figura 9.
           span Registro de verificación en la zona C
         figure
-          img.w-100(src='@/assets/curso/temas/t6/img15.svg', alt='Formato de registro de verificación de la zona C, punto C-01, con un tramo de 10 metros, 60 semillas contadas y densidades estimada y prescrita')
+          img.w-100(src='@/assets/curso/temas/t6/img15.svg', alt='Figura 9 que muestra un registro de campo del punto C-01, donde se contaron 60 semillas en 10 metros de surco y se estimaron 75.000 semillas por hectárea frente a una meta de 80.000.')
 
     p.mb-0 Al diligenciar el formato, se anotan las mediciones en el momento de realizarlas y se indican sus unidades. Si se modifica un ajuste, se conserva el dato inicial y se registra el resultado posterior en una nueva entrada. Así se puede reconstruir qué se observó, qué se hizo y cómo cambió la siembra después de la intervención.
 

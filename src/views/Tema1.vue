@@ -195,7 +195,7 @@
           h5 Figura 1.
           span Preparación de la jornada de siembra en campo
         figure
-          img.tema1-figura-jornada(src='@/assets/curso/temas/t1/img15.png', alt='Técnica de campo y operador coordinando la jornada junto a un tractor y una sembradora')
+          img.tema1-figura-jornada(src='@/assets/curso/temas/t1/img15.png', alt='Figura 1 que muestra a una técnica de campo y un operador revisando una hoja de trabajo junto a un tractor y una sembradora estacionados en un lote preparado para la siembra.')
 
     Separador
     #t_1_4.titulo-segundo.color-acento-contenido(data-aos="fade-left")

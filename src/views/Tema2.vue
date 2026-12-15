@@ -65,7 +65,7 @@
           h5 Figura 2.
           span Revisión visual de una muestra de semillas de maíz
         figure
-          img.tema2-figura-semillas(src='@/assets/curso/temas/t2/img3.png', alt='Técnica revisando visualmente una muestra de semillas de maíz junto a una balanza y registros')
+          img.tema2-figura-semillas(src='@/assets/curso/temas/t2/img3.png', alt='Figura 2 que muestra a una técnica examinando una semilla de maíz sobre una mesa de trabajo, junto a una bandeja con la muestra, una bolsa de semillas, una balanza y una hoja de registro.')
 
     Separador
     #t_2_2.titulo-segundo.color-acento-contenido(data-aos="fade-left")
@@ -221,11 +221,6 @@
             td #[strong 18]
             td #[strong 90 %]
 
-    .titulo-pastilla.tema2-pastilla.mb-4
-      .tema2-pastilla__icono
-        i.fas.fa-tractor(aria-hidden='true')
-      span Interpretación de los resultados
-
     p.mb-4 Al dividir 360 plántulas normales entre 400 semillas evaluadas y multiplicar por 100, se obtiene una germinación del 90 %. Esto significa que, bajo las condiciones de la prueba, 90 de cada 100 semillas produjeron plántulas normales. Las otras 40 semillas evaluadas dieron lugar a 22 plántulas anormales y 18 semillas sin germinar. Registrar estas categorías por separado permite distinguir dos resultados que tienen el mismo efecto sobre el porcentaje, pero que corresponden a observaciones diferentes.
 
     .row.align-items-stretch.mb-4
@@ -242,7 +237,7 @@
           h5 Figura 3.
           span Observación de la emergencia de plántulas de maíz en campo
         figure
-          img.tema2-figura-emergencia(src='@/assets/curso/temas/t2/img12.png', alt='Técnica observando la emergencia de plántulas de maíz en un lote')
+          img.tema2-figura-emergencia(src='@/assets/curso/temas/t2/img12.png', alt='Figura 3 que muestra a una técnica observando hileras de plántulas de maíz recién emergidas. En algunos tramos se aprecian espacios vacíos entre las plantas.')
 
     Separador
     #t_2_5.titulo-segundo.color-acento-contenido(data-aos="fade-left")
