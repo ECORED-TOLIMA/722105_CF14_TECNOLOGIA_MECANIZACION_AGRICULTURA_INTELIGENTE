@@ -304,12 +304,21 @@
           .col-lg-6
             h4 Corregir y repetir la prueba
             p.mb-0 Si un solo cuerpo deja semillas superficiales, se revisan su regulador de profundidad, su rueda limitadora y el desgaste del disco. Después del ajuste se repite la medición. Si cambia de forma marcada la humedad, la firmeza o la cobertura del suelo, se vuelve a comprobar el resultado.
-    p.mb-4 Una misma posición del regulador puede producir profundidades distintas entre surcos. En el siguiente video se muestra cómo comprobar en campo la profundidad de las semillas y el cierre del surco, y cómo repetir la medición para verificar el efecto de un ajuste:
+    p.mb-4 
     
-    figure
-      .video
-        iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-
+    .tarjeta.tema3-descargable.p-3.mb-5
+      .row.justify-content-around.align-items-center
+        .col-3.col-sm-2.col-lg-1
+          img(src="@/assets/curso/temas/t3/img36.svg")
+        .col
+          .row.justify-content-between.align-items-center
+            .col.mb-3.mb-sm-0
+              h4.mb-1 ¿Cómo comprobar la profundidad de siembra?
+              p.mb-0 Una misma posición del regulador puede producir profundidades distintas entre surcos. En el siguiente video se muestra cómo comprobar en campo la profundidad de las semillas y el cierre del surco, y cómo repetir la medición para verificar el efecto de un ajuste:
+            .col-sm-auto
+              a.boton.color-acento-botones.texto-blanco(:href="obtenerLink('/downloads/Anexo_comprobar_la_profundidad_de_siembra.pdf')" target="_blank")
+                span Descargar
+                i.fas.fa-file-download
     Separador
     #t_3_7.titulo-segundo.color-acento-contenido(data-aos="fade-left")
       h2 3.7 Equipos de aplicación líquida y selección de boquillas

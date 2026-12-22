@@ -1,38 +1,21 @@
 <template>
   <div ref="root" class="animatic" :class="{ 'is-fullscreen': fullscreen }">
-    <div
-      ref="stage"
-      class="animatic__stage"
-      :class="{ 'is-paused': !playing, 'is-full': scene.layout === 'full' }"
-      tabindex="0"
-      role="region"
+    <div ref="stage" class="animatic__stage" :class="{ 'is-paused': !playing, 'is-full': scene.layout === 'full' }"
+      tabindex="0" role="region"
       aria-label="Video de introducción: Siembra mecanizada y de precisión de cultivos. Barra espaciadora para reproducir o pausar, flechas para cambiar de escena."
-      @keydown="onKey"
-    >
+      @keydown="onKey">
       <!-- Imágenes con movimiento lento (Ken Burns) -->
       <div class="animatic__media">
-        <img
-          v-for="(im, k) in imageList"
-          :key="im.ref"
-          :src="im.src"
-          alt=""
-          class="animatic__img"
-          :class="['kb-' + (k % 3), { 'is-active': im.ref === cue.img }]"
-        />
+        <img v-for="(im, k) in imageList" :key="im.ref" :src="im.src" alt="" class="animatic__img"
+          :class="['kb-' + (k % 3), { 'is-active': im.ref === cue.img }]" />
       </div>
       <div class="animatic__shade"></div>
 
-      <span class="animatic__marca"
-        >Prototipo para aprobación · voz sintética</span
-      >
+
 
       <transition name="panel" mode="out-in">
         <!-- Portada -->
-        <div
-          v-if="scene.grafico === 'titulo'"
-          :key="scene.id"
-          class="animatic__portada"
-        >
+        <div v-if="scene.grafico === 'titulo'" :key="scene.id" class="animatic__portada">
           <span class="animatic__etiqueta">{{ scene.etiqueta }}</span>
           <div class="animatic__portada-titulo">{{ scene.titulo }}</div>
           <span class="animatic__portada-linea"></span>
@@ -46,9 +29,7 @@
           <!-- 1. Surco: conteo frente a distribución -->
           <div v-if="scene.grafico === 'surco'" class="g-surco">
             <div class="g-surco__contador">
-              <span
-                >Semillas depositadas: <strong>{{ seedCount }}</strong></span
-              >
+              <span>Semillas depositadas: <strong>{{ seedCount }}</strong></span>
               <span>Meta: <strong>20</strong></span>
             </div>
             <div class="g-ok" :class="{ on: on(1, 'coincidir') }">
@@ -63,92 +44,35 @@
                 </linearGradient>
               </defs>
               <text x="8" y="20" class="g-svg__label">Surco sembrado</text>
-              <rect
-                x="4"
-                y="28"
-                width="392"
-                height="40"
-                rx="8"
-                fill="url(#animatic-suelo)"
-              />
+              <rect x="4" y="28" width="392" height="40" rx="8" fill="url(#animatic-suelo)" />
               <line x1="12" y1="48" x2="388" y2="48" class="g-svg__linea" />
-              <rect
-                v-for="g in gaps"
-                :key="'g' + g"
-                :x="g - 8"
-                y="31"
-                width="16"
-                height="34"
-                rx="4"
-                class="g-gap"
-                :class="{ on: on(1, 'ninguna') }"
-              />
-              <circle
-                v-for="d in doubles"
-                :key="'d' + d"
-                :cx="d"
-                cy="48"
-                r="12"
-                class="g-double"
-                :class="{ on: on(1, 'dos semillas') }"
-              />
-              <ellipse
-                v-for="(s, i) in seeds"
-                :key="'s' + i"
-                :cx="s"
-                cy="48"
-                rx="3.6"
-                ry="5"
-                class="g-seed"
-                :class="{ on: i < seedCount }"
-              />
+              <rect v-for="g in gaps" :key="'g' + g" :x="g - 8" y="31" width="16" height="34" rx="4" class="g-gap"
+                :class="{ on: on(1, 'ninguna') }" />
+              <circle v-for="d in doubles" :key="'d' + d" :cx="d" cy="48" r="12" class="g-double"
+                :class="{ on: on(1, 'dos semillas') }" />
+              <ellipse v-for="(s, i) in seeds" :key="'s' + i" :cx="s" cy="48" rx="3.6" ry="5" class="g-seed"
+                :class="{ on: i < seedCount }" />
               <g class="g-reveal" :class="{ on: on(2, 'comprobar') }">
                 <text x="8" y="100" class="g-svg__label">
                   Distribución esperada
                 </text>
-                <rect
-                  x="4"
-                  y="108"
-                  width="392"
-                  height="40"
-                  rx="8"
-                  fill="url(#animatic-suelo)"
-                />
+                <rect x="4" y="108" width="392" height="40" rx="8" fill="url(#animatic-suelo)" />
                 <line x1="12" y1="128" x2="388" y2="128" class="g-svg__linea" />
-                <ellipse
-                  v-for="x in slots"
-                  :key="'u' + x"
-                  :cx="x"
-                  cy="128"
-                  rx="3.6"
-                  ry="5"
-                  class="g-seed on"
-                />
+                <ellipse v-for="x in slots" :key="'u' + x" :cx="x" cy="128" rx="3.6" ry="5" class="g-seed on" />
               </g>
             </svg>
             <div class="g-leyenda" :class="{ on: on(1, 'dos semillas') }">
-              <span
-                ><i class="g-leyenda__punto g-leyenda__punto--doble"></i>Dos
-                semillas</span
-              >
-              <span
-                ><i class="g-leyenda__punto g-leyenda__punto--vacio"></i>Espacio
-                vacío</span
-              >
+              <span><i class="g-leyenda__punto g-leyenda__punto--doble"></i>Dos
+                semillas</span>
+              <span><i class="g-leyenda__punto g-leyenda__punto--vacio"></i>Espacio
+                vacío</span>
             </div>
           </div>
 
           <!-- 2. Lista de verificación -->
           <ul v-else-if="scene.grafico === 'lista'" class="g-lista">
-            <li
-              v-for="it in scene.items"
-              :key="it.label"
-              class="g-item"
-              :class="{ on: on(it.cue, it.kw) }"
-            >
-              <span class="g-item__icono"
-                ><i :class="['fas', it.icon]" aria-hidden="true"></i
-              ></span>
+            <li v-for="it in scene.items" :key="it.label" class="g-item" :class="{ on: on(it.cue, it.kw) }">
+              <span class="g-item__icono"><i :class="['fas', it.icon]" aria-hidden="true"></i></span>
               <span>{{ it.label }}</span>
               <i class="fas fa-check g-item__check" aria-hidden="true"></i>
             </li>
@@ -166,10 +90,7 @@
               <span>Pérdida en campo</span>
               <strong>4 %</strong>
             </div>
-            <div
-              class="g-fila g-fila--factor"
-              :class="{ on: on(0, 'pérdidas', 1.2) }"
-            >
+            <div class="g-fila g-fila--factor" :class="{ on: on(0, 'pérdidas', 1.2) }">
               <span>0,90 × 0,96 =</span>
               <strong>0,864</strong>
             </div>
@@ -187,25 +108,13 @@
 
           <!-- 4. Tarjetas de verificación (calibración / aplicación líquida) -->
           <div v-else-if="scene.grafico === 'chips'" class="g-chips-wrap">
-            <div
-              v-if="scene.intro"
-              class="g-intro"
-              :class="{ on: on(scene.intro.cue, scene.intro.kw) }"
-            >
+            <div v-if="scene.intro" class="g-intro" :class="{ on: on(scene.intro.cue, scene.intro.kw) }">
               <i :class="['fas', scene.intro.icon]" aria-hidden="true"></i>
               {{ scene.intro.label }}
             </div>
             <div class="g-chips">
-              <div
-                v-for="it in scene.items"
-                :key="it.label"
-                class="g-chip"
-                :class="{ on: on(it.cue, it.kw) }"
-              >
-                <i
-                  :class="['fas', it.icon, 'g-chip__icono']"
-                  aria-hidden="true"
-                ></i>
+              <div v-for="it in scene.items" :key="it.label" class="g-chip" :class="{ on: on(it.cue, it.kw) }">
+                <i :class="['fas', it.icon, 'g-chip__icono']" aria-hidden="true"></i>
                 <span>{{ it.label }}</span>
                 <i class="fas fa-check g-chip__check" aria-hidden="true"></i>
               </div>
@@ -217,12 +126,8 @@
             <div class="g-ladera__mapa">
               <svg viewBox="0 0 320 150" class="g-svg" aria-hidden="true">
                 <rect width="320" height="150" rx="10" fill="#e3f3d6" />
-                <path
-                  v-for="y in [22, 48, 74, 100, 126]"
-                  :key="'c' + y"
-                  :d="`M0 ${y} C80 ${y - 16} 170 ${y + 16} 320 ${y - 6}`"
-                  class="g-curva"
-                />
+                <path v-for="y in [22, 48, 74, 100, 126]" :key="'c' + y"
+                  :d="`M0 ${y} C80 ${y - 16} 170 ${y + 16} 320 ${y - 6}`" class="g-curva" />
                 <g class="g-reveal" :class="{ on: on(0, 'pendiente') }">
                   <line x1="290" y1="18" x2="290" y2="132" class="g-flecha" />
                   <polygon points="284,124 296,124 290,136" fill="#982C03" />
@@ -230,29 +135,13 @@
                     Pendiente
                   </text>
                 </g>
-                <path
-                  d="M0 74 C80 58 170 90 320 68"
-                  class="g-ruta"
-                  :class="{ on: on(0, 'recorrido') }"
-                />
+                <path d="M0 74 C80 58 170 90 320 68" class="g-ruta" :class="{ on: on(0, 'recorrido') }" />
               </svg>
-              <i
-                class="fas fa-tractor g-ladera__tractor"
-                :class="{ on: on(0, 'recorrido') }"
-                aria-hidden="true"
-              ></i>
+              <i class="fas fa-tractor g-ladera__tractor" :class="{ on: on(0, 'recorrido') }" aria-hidden="true"></i>
             </div>
             <div class="g-chips g-chips--3">
-              <div
-                v-for="it in scene.items"
-                :key="it.label"
-                class="g-chip"
-                :class="{ on: on(it.cue, it.kw) }"
-              >
-                <i
-                  :class="['fas', it.icon, 'g-chip__icono']"
-                  aria-hidden="true"
-                ></i>
+              <div v-for="it in scene.items" :key="it.label" class="g-chip" :class="{ on: on(it.cue, it.kw) }">
+                <i :class="['fas', it.icon, 'g-chip__icono']" aria-hidden="true"></i>
                 <span>{{ it.label }}</span>
               </div>
             </div>
@@ -260,20 +149,12 @@
 
           <!-- 6. Tasa variable: mapa de zonas -->
           <div v-else-if="scene.grafico === 'zonas'" class="g-zonas">
-            <div
-              class="g-zonas__mapa"
-              :class="{
-                'is-suelo': on(0, 'condiciones'),
-                'is-dosis': on(0, 'tasa variable'),
-              }"
-            >
-              <span
-                v-for="(z, i) in zonas"
-                :key="'z' + i"
-                class="g-zonas__celda"
-                :class="'z' + z.v"
-                :style="{ transitionDelay: z.c * 60 + 'ms' }"
-              ></span>
+            <div class="g-zonas__mapa" :class="{
+              'is-suelo': on(0, 'condiciones'),
+              'is-dosis': on(0, 'tasa variable'),
+            }">
+              <span v-for="(z, i) in zonas" :key="'z' + i" class="g-zonas__celda" :class="'z' + z.v"
+                :style="{ transitionDelay: z.c * 60 + 'ms' }"></span>
             </div>
             <div class="g-leyenda on">
               <template v-if="on(0, 'tasa variable')">
@@ -300,21 +181,10 @@
           <div v-else-if="scene.grafico === 'mejora'" class="g-mejora">
             <transition name="panel" mode="out-in">
               <div v-if="cueInScene === 0" key="docs" class="g-docs">
-                <div
-                  v-for="d in scene.docs"
-                  :key="d.label"
-                  class="g-doc"
-                  :class="{ on: on(0, d.kw) }"
-                >
-                  <i
-                    :class="['fas', d.icon, 'g-doc__icono']"
-                    aria-hidden="true"
-                  ></i>
+                <div v-for="d in scene.docs" :key="d.label" class="g-doc" :class="{ on: on(0, d.kw) }">
+                  <i :class="['fas', d.icon, 'g-doc__icono']" aria-hidden="true"></i>
                   <strong>{{ d.label }}</strong>
-                  <span
-                    class="g-doc__linea"
-                    :class="{ on: on(0, 'mediciones') }"
-                  >
+                  <span class="g-doc__linea" :class="{ on: on(0, 'mediciones') }">
                     <i class="fas fa-check" aria-hidden="true"></i> Mediciones
                   </span>
                   <span class="g-doc__linea" :class="{ on: on(0, 'ajustes') }">
@@ -324,28 +194,16 @@
                 </div>
               </div>
               <div v-else key="ciclo" class="g-ciclo">
-                <i
-                  v-for="(a, k) in [
-                    'fa-arrow-right',
-                    'fa-arrow-down',
-                    'fa-arrow-left',
-                    'fa-arrow-up',
-                  ]"
-                  :key="a"
-                  :class="['fas', a, 'g-ciclo__flecha', 'a-' + k]"
-                  aria-hidden="true"
-                ></i>
-                <span
-                  class="g-ciclo__centro"
-                  :class="{ on: on(1, 'resultado') }"
-                  ><i class="fas fa-rotate" aria-hidden="true"></i
-                ></span>
-                <div
-                  v-for="(it, k) in scene.items"
-                  :key="it.label"
-                  class="g-ciclo__nodo"
-                  :class="['pos-' + k, { on: on(it.cue, it.kw) }]"
-                >
+                <i v-for="(a, k) in [
+                  'fa-arrow-right',
+                  'fa-arrow-down',
+                  'fa-arrow-left',
+                  'fa-arrow-up',
+                ]" :key="a" :class="['fas', a, 'g-ciclo__flecha', 'a-' + k]" aria-hidden="true"></i>
+                <span class="g-ciclo__centro" :class="{ on: on(1, 'resultado') }"><i class="fas fa-rotate"
+                    aria-hidden="true"></i></span>
+                <div v-for="(it, k) in scene.items" :key="it.label" class="g-ciclo__nodo"
+                  :class="['pos-' + k, { on: on(it.cue, it.kw) }]">
                   <i :class="['fas', it.icon]" aria-hidden="true"></i>
                   <span>{{ it.label }}</span>
                 </div>
@@ -356,41 +214,19 @@
           <!-- 8. Cierre: surco uniforme -->
           <div v-else-if="scene.grafico === 'cierre'" class="g-surco">
             <svg viewBox="0 0 400 110" class="g-svg" aria-hidden="true">
-              <rect
-                x="4"
-                y="58"
-                width="392"
-                height="40"
-                rx="8"
-                fill="url(#animatic-suelo-2)"
-              />
+              <rect x="4" y="58" width="392" height="40" rx="8" fill="url(#animatic-suelo-2)" />
               <defs>
-                <linearGradient
-                  id="animatic-suelo-2"
-                  x1="0"
-                  y1="0"
-                  x2="0"
-                  y2="1"
-                >
+                <linearGradient id="animatic-suelo-2" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0" stop-color="#8a5a35" />
                   <stop offset="1" stop-color="#5b3a1f" />
                 </linearGradient>
               </defs>
-              <g
-                v-for="(x, i) in slots"
-                :key="'p' + x"
-                class="g-planta"
-                :class="{ on: sceneTime > 0.4 + i * 0.07 }"
-              >
+              <g v-for="(x, i) in slots" :key="'p' + x" class="g-planta" :class="{ on: sceneTime > 0.4 + i * 0.07 }">
                 <path :d="`M${x} 70 L${x} 44`" class="g-planta__tallo" />
-                <path
-                  :d="`M${x} 52 C${x - 10} 46 ${x - 12} 38 ${x - 12} 36 C${x - 4} 40 ${x} 46 ${x} 52`"
-                  class="g-planta__hoja"
-                />
-                <path
-                  :d="`M${x} 48 C${x + 10} 42 ${x + 12} 34 ${x + 12} 32 C${x + 4} 36 ${x} 42 ${x} 48`"
-                  class="g-planta__hoja"
-                />
+                <path :d="`M${x} 52 C${x - 10} 46 ${x - 12} 38 ${x - 12} 36 C${x - 4} 40 ${x} 46 ${x} 52`"
+                  class="g-planta__hoja" />
+                <path :d="`M${x} 48 C${x + 10} 42 ${x + 12} 34 ${x + 12} 32 C${x + 4} 36 ${x} 42 ${x} 48`"
+                  class="g-planta__hoja" />
               </g>
             </svg>
             <div class="g-cierre">
@@ -402,26 +238,14 @@
       </transition>
 
       <!-- Subtítulos -->
-      <div
-        v-if="subs && cue.text"
-        class="animatic__subtitulo"
-        aria-hidden="true"
-      >
+      <div v-if="subs && cue.text" class="animatic__subtitulo" aria-hidden="true">
         {{ cue.text }}
       </div>
 
       <!-- Inicio / final -->
-      <button
-        v-if="!started || ended"
-        type="button"
-        class="animatic__inicio"
-        @click="play"
-      >
+      <button v-if="!started || ended" type="button" class="animatic__inicio" @click="play">
         <span class="animatic__inicio-boton">
-          <i
-            :class="['fas', ended ? 'fa-rotate-left' : 'fa-play']"
-            aria-hidden="true"
-          ></i>
+          <i :class="['fas', ended ? 'fa-rotate-left' : 'fa-play']" aria-hidden="true"></i>
         </span>
         <span class="animatic__inicio-texto">
           {{ ended ? 'Volver a ver' : 'Reproducir introducción' }} ·
@@ -432,112 +256,50 @@
 
     <!-- Controles -->
     <div class="animatic__controles">
-      <button
-        type="button"
-        class="animatic__btn"
-        :aria-label="playing ? 'Pausar' : 'Reproducir'"
-        :title="playing ? 'Pausar' : 'Reproducir'"
-        @click="toggle"
-      >
-        <i
-          :class="['fas', playing ? 'fa-pause' : 'fa-play']"
-          aria-hidden="true"
-        ></i>
+      <button type="button" class="animatic__btn" :aria-label="playing ? 'Pausar' : 'Reproducir'"
+        :title="playing ? 'Pausar' : 'Reproducir'" @click="toggle">
+        <i :class="['fas', playing ? 'fa-pause' : 'fa-play']" aria-hidden="true"></i>
       </button>
-      <button
-        type="button"
-        class="animatic__btn"
-        aria-label="Escena anterior"
-        title="Escena anterior"
-        @click="goScene(sceneIndex - 1)"
-      >
+      <button type="button" class="animatic__btn" aria-label="Escena anterior" title="Escena anterior"
+        @click="goScene(sceneIndex - 1)">
         <i class="fas fa-backward-step" aria-hidden="true"></i>
       </button>
-      <button
-        type="button"
-        class="animatic__btn"
-        aria-label="Escena siguiente"
-        title="Escena siguiente"
-        @click="goScene(sceneIndex + 1)"
-      >
+      <button type="button" class="animatic__btn" aria-label="Escena siguiente" title="Escena siguiente"
+        @click="goScene(sceneIndex + 1)">
         <i class="fas fa-forward-step" aria-hidden="true"></i>
       </button>
 
-      <div
-        ref="progress"
-        class="animatic__progreso"
-        role="slider"
-        aria-label="Progreso del video"
-        :aria-valuenow="Math.round(t)"
-        aria-valuemin="0"
-        :aria-valuemax="Math.round(total)"
-        :aria-valuetext="fmt(t)"
-        @click="seekClick"
-      >
-        <div
-          v-for="(s, i) in scenes"
-          :key="s.id"
-          class="animatic__seg"
-          :class="{ 'is-current': i === sceneIndex }"
-          :style="{ flexGrow: s.dur }"
-          :title="s.etiqueta + ': ' + s.titulo"
-        >
+      <div ref="progress" class="animatic__progreso" role="slider" aria-label="Progreso del video"
+        :aria-valuenow="Math.round(t)" aria-valuemin="0" :aria-valuemax="Math.round(total)" :aria-valuetext="fmt(t)"
+        @click="seekClick">
+        <div v-for="(s, i) in scenes" :key="s.id" class="animatic__seg" :class="{ 'is-current': i === sceneIndex }"
+          :style="{ flexGrow: s.dur }" :title="s.etiqueta + ': ' + s.titulo">
           <div class="animatic__seg-fill" :style="{ width: segFill(s) }"></div>
         </div>
       </div>
 
       <span class="animatic__tiempo">{{ fmt(t) }} / {{ fmt(total) }}</span>
 
-      <button
-        v-if="voiceSupported"
-        type="button"
-        class="animatic__btn"
-        :class="{ 'is-off': !voiceOn }"
-        :aria-label="voiceOn ? 'Silenciar voz' : 'Activar voz'"
-        :title="voiceOn ? 'Silenciar voz' : 'Activar voz'"
-        @click="toggleVoice"
-      >
-        <i
-          :class="['fas', voiceOn ? 'fa-volume-high' : 'fa-volume-xmark']"
-          aria-hidden="true"
-        ></i>
+      <button v-if="voiceSupported" type="button" class="animatic__btn" :class="{ 'is-off': !voiceOn }"
+        :aria-label="voiceOn ? 'Silenciar voz' : 'Activar voz'" :title="voiceOn ? 'Silenciar voz' : 'Activar voz'"
+        @click="toggleVoice">
+        <i :class="['fas', voiceOn ? 'fa-volume-high' : 'fa-volume-xmark']" aria-hidden="true"></i>
       </button>
-      <button
-        type="button"
-        class="animatic__btn"
-        :class="{ 'is-off': !subs }"
+      <button type="button" class="animatic__btn" :class="{ 'is-off': !subs }"
         :aria-label="subs ? 'Ocultar subtítulos' : 'Mostrar subtítulos'"
-        :title="subs ? 'Ocultar subtítulos' : 'Mostrar subtítulos'"
-        @click="subs = !subs"
-      >
+        :title="subs ? 'Ocultar subtítulos' : 'Mostrar subtítulos'" @click="subs = !subs">
         <i class="fas fa-closed-captioning" aria-hidden="true"></i>
       </button>
-      <button
-        type="button"
-        class="animatic__btn"
-        :aria-label="
-          fullscreen ? 'Salir de pantalla completa' : 'Pantalla completa'
-        "
-        :title="fullscreen ? 'Salir de pantalla completa' : 'Pantalla completa'"
-        @click="toggleFullscreen"
-      >
-        <i
-          :class="['fas', fullscreen ? 'fa-compress' : 'fa-expand']"
-          aria-hidden="true"
-        ></i>
+      <button type="button" class="animatic__btn" :aria-label="fullscreen ? 'Salir de pantalla completa' : 'Pantalla completa'
+        " :title="fullscreen ? 'Salir de pantalla completa' : 'Pantalla completa'" @click="toggleFullscreen">
+        <i :class="['fas', fullscreen ? 'fa-compress' : 'fa-expand']" aria-hidden="true"></i>
       </button>
     </div>
 
     <!-- Navegación por escenas -->
     <div class="animatic__escenas">
-      <button
-        v-for="(s, i) in scenes"
-        :key="s.id"
-        type="button"
-        class="animatic__escena"
-        :class="{ 'is-current': i === sceneIndex }"
-        @click="goScene(i)"
-      >
+      <button v-for="(s, i) in scenes" :key="s.id" type="button" class="animatic__escena"
+        :class="{ 'is-current': i === sceneIndex }" @click="goScene(i)">
         <span class="animatic__escena-num">{{ i + 1 }}</span>
         <span>{{ s.titulo }}</span>
       </button>
@@ -547,23 +309,16 @@
       Este navegador no ofrece voz sintética; el prototipo se reproduce con
       subtítulos.
     </div>
-
-    <button
-      type="button"
-      class="animatic__board-btn"
-      @click="showBoard = !showBoard"
-    >
+    <!-- 
+    <button type="button" class="animatic__board-btn" @click="showBoard = !showBoard">
       <i class="fas fa-table-list" aria-hidden="true"></i>
       {{
         showBoard ? 'Ocultar guion técnico' : 'Ver guion técnico (storyboard)'
       }}
     </button>
-
+-->
     <!-- Storyboard para el equipo de producción -->
-    <div
-      v-if="showBoard"
-      class="tabla-a color-acento-contenido animatic__board"
-    >
+    <div v-if="showBoard" class="tabla-a color-acento-contenido animatic__board">
       <table>
         <caption>
           Guion técnico del prototipo: escenas, imágenes, locución y gráficos en
@@ -580,30 +335,18 @@
         <tbody>
           <tr v-for="(s, i) in scenes" :key="s.id">
             <td>
-              <strong>{{ i + 1 }}. {{ s.titulo }}</strong
-              ><br />
-              <span class="animatic__board-meta">{{ s.etiqueta }}</span
-              ><br />
-              <span class="animatic__board-meta"
-                >{{ fmt(s.start) }} – {{ fmt(s.start + s.dur) }}</span
-              >
+              <strong>{{ i + 1 }}. {{ s.titulo }}</strong><br />
+              <span class="animatic__board-meta">{{ s.etiqueta }}</span><br />
+              <span class="animatic__board-meta">{{ fmt(s.start) }} – {{ fmt(s.start + s.dur) }}</span>
             </td>
             <td>
-              <figure
-                v-for="c in s.cues"
-                :key="c.id"
-                class="animatic__board-img"
-              >
+              <figure v-for="c in s.cues" :key="c.id" class="animatic__board-img">
                 <img :src="images[c.img]" alt="" />
                 <figcaption>{{ c.img }}.png</figcaption>
               </figure>
             </td>
             <td>
-              <p
-                v-for="c in s.cues.filter((c) => c.text)"
-                :key="c.id"
-                class="animatic__board-text"
-              >
+              <p v-for="c in s.cues.filter((c) => c.text)" :key="c.id" class="animatic__board-text">
                 {{ c.text }}
               </p>
               <em v-if="!s.cues.some((c) => c.text)">Sin locución (música)</em>
@@ -665,7 +408,7 @@ const SCENES = [
     id: 'titulo',
     layout: 'full',
     grafico: 'titulo',
-    etiqueta: 'Componente formativo 14 · Introducción',
+    etiqueta: '',
     titulo: 'Siembra mecanizada y de precisión de cultivos',
     pantalla: ['Título del componente sobre imagen de siembra al atardecer'],
     cues: [{ text: '', img: 't4/img17', dur: 5 }],
@@ -1364,11 +1107,9 @@ $rojo: #d9452b;
 
   .is-full & {
     background:
-      radial-gradient(
-        ellipse at center,
+      radial-gradient(ellipse at center,
         rgba($fondo, 0.35) 0%,
-        rgba($fondo, 0.85) 75%
-      ),
+        rgba($fondo, 0.85) 75%),
       linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, transparent 40%);
   }
 }
@@ -1487,6 +1228,7 @@ $rojo: #d9452b;
   .is-full & {
     right: 3%;
   }
+
   line-height: 1.35;
   text-align: center;
 }
@@ -2337,6 +2079,7 @@ $rojo: #d9452b;
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .animatic__img,
   .g-ciclo__anillo {
     animation: none !important;
