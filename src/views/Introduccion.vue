@@ -36,14 +36,19 @@
 
     .row.justify-content-center
       .col-lg-12
-        IntroAnimatic
+        
 </template>
 
 <script>
-import IntroAnimatic from '@/components/IntroAnimatic.vue'
-
 export default {
-  name: 'Introduccion',
-  components: { IntroAnimatic },
+  name: 'Sintesis',
+  mounted() {
+    this.$nextTick(() => {
+      this.$aosRefresh()
+    })
+  },
+  updated() {
+    this.$aosRefresh()
+  },
 }
 </script>
