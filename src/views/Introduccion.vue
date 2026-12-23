@@ -36,7 +36,8 @@
 
     .row.justify-content-center
       .col-lg-12
-        
+        figure.mb-0
+          img(src="@/assets/curso/temas/intro/imgvideo.png" alt="")
 </template>
 
 <script>
