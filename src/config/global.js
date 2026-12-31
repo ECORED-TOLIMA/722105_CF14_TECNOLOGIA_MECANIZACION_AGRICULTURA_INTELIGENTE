@@ -480,7 +480,7 @@ export default {
       autores: [
         {
           nombre: 'Jorge Enrique Rodríguez Vargas',
-          cargo: 'Experto temático',
+          cargo: 'Instructor técnico',
           centro: 'Centro Agropecuario La Granja - Regional Tolima',
         },
         {

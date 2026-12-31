@@ -221,8 +221,8 @@
       .col-md-6.col-xl-3
         .tema6-conectadas__tarjeta.tema6-conectadas__tarjeta--salmon.p-5
           img.tema6-conectadas__imagen.mb-4(src='@/assets/curso/temas/t6/img19.svg', alt='')
-          h5 4. Medir de nuevo y comparare
-          p.mb-0 n tres tramos nuevos de 10 m se cuentan 63, 64 y 65 semillas. El promedio de 64 semillas por tramo equivale a 80.000 semillas por hectárea. Se registran el resultado y la configuración comprobada.
+          h5 4. Medir de nuevo y comparar
+          p.mb-0 En tres tramos nuevos de 10 m se cuentan 63, 64 y 65 semillas. El promedio de 64 semillas por tramo equivale a 80.000 semillas por hectárea. Se registran el resultado y la configuración comprobada.
 
     p.mb-4 En los tramos de prueba, la estimación pasó de 75.000 a 80.000 semillas por hectárea después del ajuste. Para evitar que la diferencia vuelva a presentarse, la finca incorpora al alistamiento la comprobación del modo activo y de la tasa que muestra la terminal al entrar al lote.
 

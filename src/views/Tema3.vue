@@ -314,7 +314,7 @@
           .row.justify-content-between.align-items-center
             .col.mb-3.mb-sm-0
               h4.mb-1 ¿Cómo comprobar la profundidad de siembra?
-              p.mb-0 Una misma posición del regulador puede producir profundidades distintas entre surcos. En el siguiente video se muestra cómo comprobar en campo la profundidad de las semillas y el cierre del surco, y cómo repetir la medición para verificar el efecto de un ajuste:
+              p.mb-0 Una misma posición del regulador puede producir profundidades distintas entre surcos. En el siguiente documento se muestra cómo comprobar en campo la profundidad de las semillas y el cierre del surco, y cómo repetir la medición para verificar el efecto de un ajuste:
             .col-sm-auto
               a.boton.color-acento-botones.texto-blanco(:href="obtenerLink('/downloads/Anexo_comprobar_la_profundidad_de_siembra.pdf')" target="_blank")
                 span Descargar

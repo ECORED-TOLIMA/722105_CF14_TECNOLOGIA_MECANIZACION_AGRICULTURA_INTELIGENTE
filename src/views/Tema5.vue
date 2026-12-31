@@ -94,7 +94,7 @@
             td 12 ha
             td 75.000 semillas/ha
             td 900.000
-            td 288 kg
+            td 288,0 kg
           tr
             td Zona C
             td 6 ha
@@ -102,11 +102,11 @@
             td 480.000
             td 153,6 kg
           tr
-            td #[strong Total]
+            td #[strong Total del lote]
             td #[strong 24 ha]
-            td —
+            td #[strong 75.000 semillas/ha en promedio]
             td #[strong 1.800.000]
-            td #[strong 576 kg]
+            td #[strong 576,0 kg]
 
     .cajon.color-primario.p-4.mb-0
       p.mb-0 En la zona A, 6 × 70.000 = 420.000 semillas. Esta cantidad equivale a 420 grupos de mil semillas. Al multiplicar 420 × 320 g, se obtienen 134.400 g, es decir, 134,4 kg. Con las áreas y las dosis del ejercicio, la finca requiere los mismos 576 kg estimados para la siembra uniforme. En este caso, el cambio está en cómo se distribuye la semilla entre las zonas.
@@ -211,7 +211,7 @@
       .bloque-texto-g__texto.p-4
         p.mb-0 En la zona C del lote de maíz, la meta de 80.000 semillas por hectárea con surcos separados 0,80 m equivale a 6,4 semillas por metro de surco. En un tramo de 10 m se esperan aproximadamente 64 semillas. Si en varias muestras representativas se encuentran cerca de 60, la entrega se aproxima a 75.000 semillas por hectárea. En ese caso, conviene confirmar la ubicación de los tramos, la tasa seleccionada en la terminal y el funcionamiento del dosificador antes de atribuir la diferencia a una falla específica.
 
-    p.mb-4 Para interpretar el resultado completo, se comparan los datos en tres momentos, desde la entrega de la semilla hasta la cosecha de la siguiente manera:
+    p.mb-4 Para interpretar el resultado completo, se comparan los datos en tres momentos, desde la entrega de la semilla hasta la cosecha, de la siguiente manera:
 
     AcordionA.tema5-acordeon.mb-0(tipo='a', clase-tarjeta='tarjeta tema5-acordeon__tarjeta')
       .row.align-items-center(titulo='Durante la siembra')

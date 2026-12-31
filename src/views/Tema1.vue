@@ -166,7 +166,7 @@
             .tema2-calculo__operacion
               span 24 ha
               span.mx-2 ÷
-              span 0.8
+              span 0,8
               span.tema2-fraccion.mx-2
                 span.tema2-fraccion__numerador ha
                 span.tema2-fraccion__denominador h
